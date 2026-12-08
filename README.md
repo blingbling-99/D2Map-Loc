@@ -8,9 +8,17 @@ D²Map-Loc is a deterministic, training-free selector for retaining exactly
 normalized descriptor space while leaving descriptor values, coordinates, the
 Gaussian representation, and the localization backend unchanged.
 
-This public repository intentionally contains the **core method only**. It does
-not redistribute 7-Scenes, ULF-Loc, pretrained weights, Gaussian maps, paper
-artifacts, internal experiment logs, or evaluation caches.
+## Rebuttal evidence snapshot
+
+This documentation branch includes the [rebuttal evidence summary](rebuttal/README.md)
+prepared on **8 December 2026**. It contains author-reported aggregate results,
+comparison limits, and a status list for source artifacts. Original per-query
+records and sealed run manifests have not yet been deposited in this branch.
+The 7-Scenes candidate-qualification repair is still pending in this snapshot.
+
+The implementation remains the **core method only**. This branch additionally
+publishes a documented aggregate evidence snapshot. It does not redistribute
+7-Scenes, ULF-Loc, pretrained weights, Gaussian maps, or evaluation caches.
 
 ## Method
 

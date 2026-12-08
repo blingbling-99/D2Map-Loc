@@ -1,0 +1,99 @@
+{
+  "snapshot_id": "d2map-rebuttal-2026-12-08-summary-v1",
+  "snapshot_date": "2026-12-08",
+  "date_timezone": "Asia/Shanghai",
+  "repository": "blingbling-99/D2Map-Loc",
+  "documentation_branch": "rebuttal-evidence-20261208",
+  "base_code_commit": "e6ddb16f3def08f68e2fc30f95cb5820294d9395",
+  "status": "AUTHOR_REPORTED_AGGREGATES_SOURCE_ARTIFACTS_PENDING",
+  "final_qualified_indoor_pool_results_available": false,
+  "indoor_scope": "training_observation_rebuilt_maps_retained_candidate_pools_pending_qualification",
+  "indoor_retained_rows": 140000,
+  "indoor_rows_missing_prescribed_support_evidence": 1630,
+  "cambridge_scope": "repaired_four_scene_followup",
+  "cambridge_official_queries": 1158,
+  "cambridge_common_valid_queries": 1128,
+  "source_artifacts_deposited": false,
+  "summary_tables_original_sealed_csv_copies": false,
+  "raw_bootstrap_recomputed_here": false,
+  "plot_type": "redraw_of_reported_aggregate_point_estimates_and_intervals",
+  "private_review_material_included": false,
+  "dataset_images_or_models_redistributed": false,
+  "sources": [
+    {
+      "source_id": "S01",
+      "description": "Unified-backend 5k results",
+      "source_type": "author_reported_summary",
+      "original_artifacts_deposited": false,
+      "original_run_sha256": null,
+      "independent_raw_verification_completed": false
+    },
+    {
+      "source_id": "S02",
+      "description": "CPU quality-cost bridge and repaired Cambridge follow-up",
+      "source_type": "author_reported_summary",
+      "original_artifacts_deposited": false,
+      "original_run_sha256": null,
+      "independent_raw_verification_completed": false
+    },
+    {
+      "source_id": "S03",
+      "description": "Lloyd representative study",
+      "source_type": "author_reported_summary",
+      "original_artifacts_deposited": false,
+      "original_run_sha256": null,
+      "independent_raw_verification_completed": false
+    },
+    {
+      "source_id": "S04",
+      "description": "CPU scaling and Cambridge sensitivity",
+      "source_type": "author_reported_summary",
+      "original_artifacts_deposited": false,
+      "original_run_sha256": null,
+      "independent_raw_verification_completed": false
+    },
+    {
+      "source_id": "S05",
+      "description": "Mapping provenance and historical tail replay",
+      "source_type": "author_reported_summary",
+      "original_artifacts_deposited": false,
+      "original_run_sha256": null,
+      "independent_raw_verification_completed": false
+    },
+    {
+      "source_id": "S06",
+      "description": "Component ablations",
+      "source_type": "author_reported_summary",
+      "original_artifacts_deposited": false,
+      "original_run_sha256": null,
+      "independent_raw_verification_completed": false
+    }
+  ],
+  "checksum_scope": "Public snapshot files only; these hashes do not replace original experiment seals.",
+  "public_artifacts": [
+    "COSTS.md",
+    "DIAGNOSTICS.md",
+    "METHODS_AND_STATISTICS.md",
+    "PROTOCOL_AND_PROVENANCE.md",
+    "README.md",
+    "RESPONSE_DRAFT.md",
+    "RESULTS.md",
+    "SOURCES.md",
+    "evidence_manifest.json",
+    "figures/paired_differences.svg",
+    "figures/render_paired_differences.py",
+    "summaries/absolute_metrics.csv",
+    "summaries/construction_costs.csv",
+    "summaries/paired_results.csv",
+    "SHA256SUMS"
+  ],
+  "package_validation": {
+    "relative_links_checked": 28,
+    "paired_comparison_rows": 15,
+    "absolute_metric_rows": 12,
+    "construction_cost_rows": 12,
+    "plot_comparisons_matched_to_csv": 7,
+    "private_path_or_secret_pattern_scan": "no_matches",
+    "raw_experiment_recomputation": false
+  }
+}
