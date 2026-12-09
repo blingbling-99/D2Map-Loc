@@ -27,5 +27,10 @@ d2map-loc = "d2map_loc.cli:main"
 [project.optional-dependencies]
 test = ["pytest>=7"]
 
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["d2map_loc*"]
+exclude = ["rebuttal*", "tests*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
