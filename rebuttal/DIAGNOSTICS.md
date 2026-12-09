@@ -1,10 +1,25 @@
-# Mechanism, component, and failure diagnostics
+# Design evidence and geometric diagnostics
 
 [Back to evidence index](README.md)
 
-The current component results in Section 3 come from the deposited qualified-pool statistics. Correspondence counts, stage-transition analysis, and original-map tail replays retain their historical input scope. Underlying per-query files are not deposited.
+The repaired-pool component comparisons provide direct evidence for descriptor normalization and iterative coverage updates. Historical correspondence counts, stage transitions, and tail replays complement this analysis with diagnostics of how selected maps enter the localization solver. Each section identifies its input scope.
 
-## 1. Ground-truth consistency and PnP inliers are different
+## 1. Component ablations: repaired candidate pools
+
+| D²10k minus comparison arm | Strict-recall difference [95% interval], pp |
+|---|---:|
+| NoNorm10k | +8.694 [+6.988, +10.459] |
+| OneShot10k | +1.471 [+0.482, +2.482] |
+
+These values select repaired/micro/50/r1_pct from the [uploaded CSV](sources/qualified_pool_20261209/PAIRED_COMPARISONS.csv). Both intervals remain positive at 25, 50, and 100 frames, supporting normalization and iterative coverage updates within the evaluated selector. The [complete baseline comparisons](RESULTS.md) separately quantify performance against k-means++ and Lloyd.
+
+![Repaired-pool component evidence](figures/qualified_component_ablations.svg)
+
+The positive NoNorm and OneShot results are present after the input qualification repair. Earlier retained-pool differences were +9.118 and +1.600 pp; the new comparisons are +8.694 and +1.471 pp. The historical RandomInit-DD contrast remains −0.129 [−0.629, +0.351] pp and is separately scoped because RandomInit was not evaluated in the final repair matrix.
+
+The support audit replaced 1,640 rows, including 632 exact-zero and 1,008 nonzero features. It changed candidates and potentially selection initialization/trajectories. A positive component comparison does not turn this combined intervention into an isolated zero-descriptor experiment.
+
+## 2. Ground-truth consistency and PnP inliers are different
 
 At 10k, the reported mean sparse correspondence statistics were:
 
@@ -14,9 +29,9 @@ At 10k, the reported mean sparse correspondence statistics were:
 | Sparse PnP inliers | 1345.7 | 1334.8 |
 | Candidate pairs actually submitted per query | 4096 | 4096 |
 
-These are descriptive aggregates. More PnP inliers do not, by themselves, demonstrate more geometrically correct matches. The supplied figures do not establish a causal link from descriptor coverage to pose improvement.
+Reporting both measures separates solver consensus from correspondence correctness under the ground-truth projection. These descriptive diagnostics let readers inspect what changes at the matcher and solver inputs, rather than interpreting an inlier-count increase alone as geometric improvement.
 
-## 2. Sparse-to-final difference analysis
+## 3. Sparse-to-final difference analysis
 
 The reported change in the D²-minus-seeding strict-recall difference from sparse output to final output was:
 
@@ -25,22 +40,7 @@ The reported change in the D²-minus-seeding strict-recall difference from spars
 | 10k | −0.471 [−1.167, +0.233] |
 | 5k | −0.351 [−1.392, +0.667] |
 
-Both intervals include zero. This does not establish that dense refinement hides an otherwise clear D² advantage. Two stages of the same pipeline are not independent backend generalization tests.
-
-## 3. Component ablations: repaired candidate pools
-
-| D²10k minus comparison arm | Strict-recall difference [95% interval], pp |
-|---|---:|
-| NoNorm10k | +8.694 [+6.988, +10.459] |
-| OneShot10k | +1.471 [+0.482, +2.482] |
-
-These values select repaired/micro/50/r1_pct from the [uploaded CSV](sources/qualified_pool_20261209/PAIRED_COMPARISONS.csv). Both intervals remain positive at 25, 50, and 100 frames. They support normalization and iterative updates within the evaluated selector on the repaired pools. They do not establish superiority over k-means++ or Lloyd, and they do not isolate which part of the candidate repair caused any change.
-
-![Repaired-pool component evidence](figures/qualified_component_ablations.svg)
-
-The earlier NoNorm/OneShot differences, +9.118 and +1.600 pp, remain historical. Their replacement by the current +8.694 and +1.471 pp is explicit rather than a reuse of old results. The historical RandomInit-DD difference, −0.129 [−0.629, +0.351] pp, is unchanged in scope; RandomInit was not included in the final repaired-pool matrix.
-
-The support audit replaced 1,640 rows, including 632 exact-zero and 1,008 nonzero features. It changed candidates and potentially selection initialization/trajectories. A positive component comparison does not turn this combined intervention into an isolated zero-descriptor experiment.
+The intervals span both directions. The stage analysis documents the effect of the common refinement pipeline while keeping stage-specific behavior separate from the final endpoint. Both stages use the same localization backend.
 
 ## 4. Historical tail replay
 

@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "d2map-rebuttal-2026-12-09-qualified-sources-v3",
+  "snapshot_id": "d2map-rebuttal-2026-12-09-contribution-presentation-v4",
   "snapshot_date": "2026-12-09",
   "date_timezone": "Asia/Shanghai",
   "repository": "blingbling-99/D2Map-Loc",
@@ -117,6 +117,7 @@
   "checksum_scope": "Public snapshot files only; these hashes do not replace original experiment seals.",
   "public_artifacts": [
     "CHANGELOG.md",
+    "CONTRIBUTION_AND_EVIDENCE.md",
     "COSTS.md",
     "DIAGNOSTICS.md",
     "METHODS_AND_STATISTICS.md",
@@ -146,16 +147,16 @@
     "SHA256SUMS"
   ],
   "package_validation": {
-    "status": "passed_source_file_and_public_summary_consistency_checks",
+    "status": "passed_editorial_and_numeric_preservation_checks",
     "primary_paired_comparison_rows": 13,
     "qualified_pool_primary_rows": 8,
     "absolute_metric_rows": 123,
     "historical_indoor_paired_comparison_rows": 10,
     "historical_indoor_absolute_metric_rows": 9,
     "construction_cost_rows": 12,
-    "response_body_whitespace_words": 373,
+    "response_body_whitespace_words": 383,
     "raw_experiment_recomputation": false,
-    "relative_links_checked": 59,
+    "relative_links_checked": 84,
     "uploaded_source_files_byte_identical": 3,
     "uploaded_statistical_rows_checked": 4608,
     "plot_comparisons_matched_to_sources": 12,
@@ -166,9 +167,13 @@
     "cambridge_values_match_previous_snapshot": true,
     "historical_indoor_values_preserved": true,
     "construction_csv_unchanged": true,
-    "private_path_or_secret_pattern_scan": "no_matches"
+    "private_path_or_secret_pattern_scan": "no_matches",
+    "source_summary_and_figure_blobs_unchanged": 17,
+    "all_original_numeric_evidence_preserved": true,
+    "body_primary_tradeoff_direction_explicit": true,
+    "body_point_estimate_and_cost_scope_checked": true
   },
-  "previous_snapshot_commit": "db13b344b774f5fe8391f24285a72f8653126ced",
+  "previous_snapshot_commit": "2e15916df9d0116d4bd94ec75395a24ff6a45a5e",
   "qualified_pool_run_status": "complete_as_documented_in_uploaded_final_report",
   "qualified_pool_run_id": "rebuttal_d2map_qualified_pool_20261208_084606",
   "qualified_pool_estimates_publication_status": "all_eight_primary_contrasts_and_report_absolute_values_available",
@@ -237,5 +242,13 @@
     "intervals_source": "uploaded_final_report_and_English_facts",
     "separate_difference_in_differences_csv_deposited": false,
     "intervals_independently_recomputed": false
+  },
+  "presentation_revision": "contribution_focused_summary_with_complete_numeric_evidence_preserved",
+  "new_experiments_or_inferential_statistics_in_this_revision": false,
+  "derived_descriptive_value_added": {
+    "metric": "offline_construction_time_reduction_percent",
+    "formula": "(158.53 - 91.49) / 158.53 * 100",
+    "rounded_value": 42.3,
+    "scope": "historical_retained_pool_single_core_dense_distance_seeding_comparison"
   }
 }

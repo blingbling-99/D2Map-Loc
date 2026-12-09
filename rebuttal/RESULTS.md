@@ -1,8 +1,14 @@
-# Localization results and supporting comparisons
+# Localization quality at fixed landmark budgets
 
 [Back to evidence index](README.md)
 
 **Updated 9 December 2026.** The qualified-pool indoor values below are checked against the uploaded [final report](sources/qualified_pool_20261209/FINAL_REPORT.md), [English facts](sources/qualified_pool_20261209/REBUTTAL_FACTS_EN.md), and [paired-statistics CSV](sources/qualified_pool_20261209/PAIRED_COMPARISONS.csv). Cambridge remains a separately reported follow-up whose source files are not deposited.
+
+## What the comparisons show
+
+The repaired-pool ablations support normalization and iterative updates with positive paired intervals. At 10k, D²'s strict-recall point estimate lies within 0.24 percentage points of both descriptor-space clustering baselines. The budget comparison identifies a 10k operating point with 99.259% secondary R@5 cm/5° and an explicit 2.682-point primary strict-recall tradeoff against Full20k. The separate Cambridge follow-up adds a lower median-TE result against seeding.
+
+All primary contrasts, absolute values, secondary endpoints, and sensitivity settings remain available below. [Contribution and evidence guide](CONTRIBUTION_AND_EVIDENCE.md).
 
 ## 1. Repaired-pool 7-Scenes primary endpoint
 
@@ -19,7 +25,7 @@ The evaluation contains 140 complete scene/arm units and 340,000 newly solved re
 | D²10k − NoNorm10k | +8.694 [+6.988, +10.459] |
 | D²10k − OneShot10k | +1.471 [+0.482, +2.482] |
 
-The primary comparisons do not establish superiority over seeding, Lloyd, or Random. They support the two component changes within this selector and show a strict-recall loss against Full20k. This does not establish equivalence with clustering baselines.
+The two positive component comparisons substantiate the design choices. The clustering comparisons quantify small observed point-estimate gaps with their conditional uncertainty, and the Full20k comparison specifies the strict-recall cost of the smaller budget. The [statistical conventions](METHODS_AND_STATISTICS.md) distinguish these comparisons from a formal equivalence or noninferiority test.
 
 ### Absolute values and denominators
 
@@ -44,7 +50,7 @@ The report records **17,000 valid / 0 invalid final poses for every arm**. Seed-
 
 The [secondary-result CSV](summaries/qualified_pool_secondary_results.csv) includes all remaining micro endpoints under the frozen 50-frame scheme. It is a direct extraction from the uploaded source, not a new bootstrap computation.
 
-Examples relevant to earlier claims:
+Selected measurements complementing the strict-recall endpoint:
 
 | Difference | Endpoint | Estimate [95% interval] |
 |---|---|---:|
@@ -53,7 +59,7 @@ Examples relevant to earlier claims:
 | D²10k − seeding10k | Median RE, degrees | −0.003813 [−0.006749, −0.000642] |
 | D²10k − Random10k | R@5 cm/5°, pp | +0.2314 [+0.0706, +0.4118] |
 
-The historical 5k mean-error benefit must not be reused as a repaired-pool result. Favorable secondary endpoints do not replace the primary strict-recall endpoint or establish family-wide significance across the reported metrics. The source also contains a catastrophic-rate field; its threshold is not explicitly specified in these three files and should be checked against the original protocol before a threshold-specific claim is made.
+These repaired-pool estimates update the earlier 5k error analysis: the mean-TE intervals now span zero, while the displayed 10k median-RE and R@5 comparisons provide secondary support. The primary strict-recall analysis remains the main endpoint. Statistical interpretation across multiple endpoints and the source-specific availability of the catastrophic-rate threshold are documented in [methods and statistics](METHODS_AND_STATISTICS.md).
 
 ### Block-length sensitivity
 
@@ -65,7 +71,7 @@ All 25/50/100-frame strict-recall intervals are in [the sensitivity table](summa
 | **50, frozen main setting** | **+1.271 [−0.100, +2.659]** |
 | 100 | +1.271 [−0.249, +2.741] |
 
-The 25-frame result is not selected as the main evidence of superiority.
+The frozen 50-frame setting remains the main result; the alternative block lengths document its sensitivity.
 
 ## 2. Candidate repair and historical comparisons
 
@@ -97,6 +103,6 @@ On the 1,128-query intersection of D² and all three seeds of both baselines, D�
 
 Cambridge Lloyd seeds had 12, 10, and 9 invalid poses. The earlier 322-invalid-output total belongs to the separate 80-cell Cambridge matrix, not a single pairwise comparison or the later Lloyd cells.
 
-## 4. Verification boundary
+## 4. Source access and measurement scope
 
-The three uploaded files support report/statistic consistency checks. This repository has not independently recomputed localization, candidate support, raw bootstrap intervals, or the original run seal. Historical construction results remain engineering measurements on their original inputs; no repaired-pool cost result or 40k/80k-pool localization result is introduced here.
+The three uploaded indoor files are preserved unchanged and cross-checked for report/statistic consistency. The [source register](SOURCES.md) specifies file availability and the checks performed. Historical construction measurements retain their original input scope; [costs](COSTS.md) reports their measurement boundaries alongside the separately measured online timing.

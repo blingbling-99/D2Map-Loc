@@ -8,21 +8,21 @@ D²Map-Loc is a deterministic, training-free selector for retaining exactly
 normalized descriptor space while leaving descriptor values, coordinates, the
 Gaussian representation, and the localization backend unchanged.
 
-## Rebuttal evidence snapshot
+## Rebuttal evidence
 
-This documentation branch includes the [rebuttal evidence](rebuttal/README.md)
-updated on **9 December 2026**. The qualified-pool final report, English facts,
-and complete paired-statistics CSV are now [deposited unchanged](rebuttal/sources/qualified_pool_20261209/README.md).
-The reports and statistical tables have been cross-checked. The evidence pages
-include all eight indoor primary contrasts, component ablations, Cambridge
-follow-up results, historical measurements, and their respective scope.
+The [evidence page](rebuttal/README.md) presents repaired-pool component gains,
+same-pool clustering comparisons, the landmark-budget tradeoff, the separate
+Cambridge follow-up, and measured offline construction costs.
 
-Per-query outputs, pointwise candidate-support records, and the original run seal
-are not part of this deposit. The source-file checks do not independently
-reproduce the experiment.
+The [contribution guide](rebuttal/CONTRIBUTION_AND_EVIDENCE.md) connects these
+results to budgeted Gaussian-map localization. The [author response](rebuttal/RESPONSE_DRAFT.md)
+summarizes the findings within 400 words. The final indoor report, English facts,
+and complete paired-statistics CSV are [deposited unchanged](rebuttal/sources/qualified_pool_20261209/README.md),
+with source and measurement scope documented alongside the results.
 
-The implementation remains the **core method only**. No dataset images,
-pretrained weights, Gaussian maps, or localization caches are redistributed.
+This remains the **core implementation**, with an accompanying evidence deposit.
+The public files contain no dataset images, pretrained weights, Gaussian maps,
+or localization caches.
 
 ## Method
 

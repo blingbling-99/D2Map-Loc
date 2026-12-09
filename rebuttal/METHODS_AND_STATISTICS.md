@@ -53,6 +53,6 @@ The uploaded paired CSV has 4,608 unique rows spanning eight contrasts, historic
 
 A paired interval spanning zero does not prove equality or noninferiority. The reported intervals are endpoint-specific, conditional comparisons; this snapshot makes no family-wide guarantee across all explored metrics.
 
-A smaller descriptor-space clustering objective is not automatically a smaller pose error. PnP inliers are also distinct from correspondences verified against ground-truth reprojections.
+Descriptor-space objectives, final pose errors, solver inliers, and ground-truth-verified correspondences measure different aspects of the pipeline and are reported separately. The uploaded statistical CSV also contains a catastrophic-rate field; the threshold is not explicitly specified in these three source files, so a threshold-specific claim requires the original protocol.
 
 The source CSV is preserved unchanged; derived tables extract its estimates or transcribe report-rounded absolute values. Figure scripts read the deposited indoor statistics and the separately scoped Cambridge summaries. No bootstrap distribution is recomputed from raw query records.

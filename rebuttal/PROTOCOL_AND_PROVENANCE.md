@@ -1,8 +1,8 @@
-# Protocol and provenance
+# Shared evaluation protocol and candidate qualification
 
 [Back to evidence index](README.md)
 
-**Updated 9 December 2026.** The final report, English facts, and paired-statistics file are now deposited. Their numerical summaries have been cross-checked. Pointwise support files, per-query outputs, and the original run seal remain unavailable for independent verification.
+**Updated 9 December 2026.** The final indoor evaluation uses training-observation maps, shared qualified candidate pools, a frozen localization backend, and all official queries. The deposited report documents 140 complete scene/arm units and 340,000 new solves. The protocol below records how this comparison was established; [source availability and checks](SOURCES.md) are documented separately.
 
 ## Evidence lineage
 

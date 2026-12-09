@@ -2,6 +2,17 @@
 
 [Back to evidence index](README.md)
 
+## 9 December 2026 — contribution-focused evidence presentation
+
+- Added a contribution guide connecting the method's purpose to component evidence, strong same-pool baselines, the landmark-budget tradeoff, outdoor validation, and offline construction measurements.
+- Reorganized the evidence homepage and author response to present the supported design contributions first.
+- Presented the reported 99.259% secondary R@5 point estimate alongside the 2.682-point primary strict-recall tradeoff when halving the landmark budget.
+- Kept point-estimate comparisons distinct from equivalence claims and kept historical engineering measurements separate from repaired-pool localization.
+- Consolidated source/verification explanations in their dedicated pages while retaining the original initialization correction in the visible protocol.
+- Preserved every source file, numerical CSV, figure, and recorded comparison. This revision changes presentation and adds no experiments or statistical results.
+
+[Previous fixed evidence version](https://github.com/blingbling-99/D2Map-Loc/tree/2e15916df9d0116d4bd94ec75395a24ff6a45a5e/rebuttal).
+
 ## 9 December 2026 — three source files deposited and full primary table added
 
 - Preserved the received FINAL_REPORT.md, REBUTTAL_FACTS_EN.md, and 4,608-row PAIRED_COMPARISONS.csv unchanged, with received/public-copy SHA-256 values.

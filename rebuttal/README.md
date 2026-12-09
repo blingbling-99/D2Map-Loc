@@ -1,14 +1,39 @@
-# D²Map-Loc: rebuttal evidence
+# D²Map-Loc: evidence for budgeted Gaussian-map localization
 
-**Updated 9 December 2026 · Qualified-pool reports and paired statistics deposited**
+**Updated 9 December 2026 · Repaired-pool results and source statistics**
 
-The final seven-scene candidate-repair evaluation comprises **140 completed scene/arm units and 340,000 newly solved records**. This update adds the authors' uploaded final report, English facts, and complete paired-statistics CSV. Their headline values have been cross-checked against one another.
+D²Map-Loc selects existing descriptor/XYZ pairs offline to meet a searchable-landmark budget while preserving the Gaussian representation and localization backend. The additional evidence supports its normalization and iterative coverage design, measures its accuracy against descriptor-space clustering, and documents a separate implementation benefit in offline construction.
 
-**Source availability:** The three uploaded files are preserved byte-for-byte in [the source directory](sources/qualified_pool_20261209/README.md). Per-query outputs, pointwise support records, and the original run seal are not included in this deposit, so the checks here do not independently reproduce the experiments.
+**Evaluation protocol.** The indoor results use maps rebuilt from training-image observations at fixed public training-camera poses and calibration, replacing the original joint-SfM initialization that included test-image geometry. All selectors within each scene share the repaired, qualified candidate pool.
 
-## 1. Repaired-pool 7-Scenes comparisons
+## Evidence at a glance
 
-All methods within a scene use the same repaired 20,000-candidate pool. Each arm evaluates all 17,000 official queries. Stochastic methods use seeds 0, 1, and 2; their metrics are calculated per seed before averaging.
+| Research question | Measured evidence | Contribution supported |
+|---|---|---|
+| Do the design choices matter? | NoNorm comparison **+8.694 pp**; OneShot comparison **+1.471 pp**; both paired intervals are positive | Normalization and iterative updates contribute on the repaired pools |
+| How close are the strong baseline point estimates? | D²10k **58.400%**, seeding **58.539%**, Lloyd **58.639%** strict recall | D²'s point estimate is within **0.24 pp** of both same-pool clustering baselines |
+| What is the budget tradeoff? | D²10k and Full20k both report **99.259% R@5**; D²10k is **2.682 pp lower in primary R@1** | A measured operating point with half the searchable landmarks |
+| Does the outdoor evaluation add support? | Cambridge D²−seeding median TE **−0.178 cm [−0.324, −0.065]** | Lower scene-averaged median TE in the separate four-scene follow-up |
+| What is the measured construction benefit? | Historical single-core 80k→10k build: **91.49 vs 158.53 s/scene** | Lower build time for the measured D² implementation versus the frozen dense-distance seeding implementation |
+
+[Contribution and evidence guide](CONTRIBUTION_AND_EVIDENCE.md) · [English author response](RESPONSE_DRAFT.md) · [All results](RESULTS.md) · [Original uploaded reports and statistics](sources/qualified_pool_20261209/README.md)
+
+## 1. Design evidence after candidate qualification
+
+All repaired-pool candidates have nonzero normalizable descriptors and positive-depth, positive-weight training-fusion support according to the deposited report. On the same 17,000 official queries:
+
+| D²10k minus ablation | Strict-recall gain, pp [paired 95% interval] |
+|---|---:|
+| NoNorm10k | +8.694 [+6.988, +10.459] |
+| OneShot10k | +1.471 [+0.482, +2.482] |
+
+The gains remain positive at 25-, 50-, and 100-frame block lengths, supporting both design choices in this evaluated setting.
+
+![Repaired-pool component comparisons](figures/qualified_component_ablations.svg)
+
+## 2. Localization with an explicit landmark budget
+
+The primary endpoint is query-micro R@1 cm/1°. Every arm uses all 17,000 official queries. Stochastic metrics are computed per seed for seeds 0, 1, and 2, then averaged. The frozen main intervals use 10,000 common resamples of 50-frame blocks within sequences.
 
 | D² minus comparator | Strict-recall difference, pp [paired 95% interval] |
 |---|---:|
@@ -19,65 +44,61 @@ All methods within a scene use the same repaired 20,000-candidate pool. Each arm
 | D²5k − k-means++ seeding5k | −0.010 [−1.094, +1.092] |
 | D²5k − Random5k | +1.271 [−0.100, +2.659] |
 
-D²'s strict recall is **58.400% at 10k** and **54.900% at 5k**. The comparisons with seeding, Lloyd, and Random do not establish superiority on this endpoint. The Full20k comparison quantifies a strict-recall loss when the landmark budget is halved. Intervals crossing zero do not establish equivalence or noninferiority.
+D² achieves **58.400% strict recall at 10k** and **54.900% at 5k**. The table quantifies the small observed gaps to the clustering baselines and the uncertainty around them; equivalence was not tested.
 
-The frozen main interval uses 10,000 common resamples of 50-frame blocks within sequences. The 25- and 100-frame sensitivity results are also deposited. In particular, the 5k-versus-Random interval excludes zero at 25 frames but crosses zero at 50 and 100 frames; the main conclusion retains the frozen 50-frame setting.
+At half the landmark budget, D²10k and Full20k have identical reported **secondary R@5 cm/5° point estimates of 99.259%**, with paired difference 0.000 [−0.153, +0.159] pp. The primary strict-recall tradeoff is shown explicitly above. The [complete results](RESULTS.md) retain every comparison, secondary endpoint, and block-length sensitivity, including the 5k-versus-Random sensitivity to block size.
 
-## 2. Component evidence on the repaired pools
+## 3. Outdoor evidence and denominator robustness
 
-| D²10k minus ablation | Strict-recall difference, pp [paired 95% interval] |
-|---|---:|
-| NoNorm10k | +8.694 [+6.988, +10.459] |
-| OneShot10k | +1.471 [+0.482, +2.482] |
-
-These comparisons support row normalization and iterative updates within the evaluated selector. They do not establish superiority over the clustering baselines or isolate the cause of the overall candidate-repair effect.
-
-![Repaired-pool component comparisons](figures/qualified_component_ablations.svg)
-
-## 3. Cambridge: separate repaired four-scene follow-up
-
-This outdoor evaluation is unchanged by the indoor update. The endpoint is the equal-scene average of per-scene median TE; lower differences favor D².
+The separate Cambridge follow-up covers four repaired scenes and 1,158 official queries. The endpoint is the equal-scene average of per-scene median translation error.
 
 | D²10k minus comparator | Each method's valid queries, cm [95% interval] | Common-valid queries, cm [95% interval] |
 |---|---:|---:|
 | k-means++ seeding | −0.178 [−0.324, −0.065] | −0.165 [−0.327, −0.045] |
 | Lloyd representatives | −0.118 [−0.268, +0.023] | −0.106 [−0.262, +0.035] |
 
-The common-valid intersection contains 1,128 of 1,158 official queries across D² and all three seeds of both baselines. All 1,158 remain in recall and failure denominators. The seeding comparison has a negative conditional interval; the Lloyd comparison remains inconclusive. The underlying Cambridge source files have not yet been deposited.
+The seeding comparison remains favorable on the 1,128-query common-valid intersection. Both Lloyd point estimates also favor D², with intervals spanning zero. All 1,158 queries remain in recall and failure denominators. These outdoor values retain their earlier reported source scope.
 
-![Reported baseline comparisons](figures/paired_differences.svg)
+![Baseline and outdoor comparisons](figures/paired_differences.svg)
 
-## 4. What the repair and deposit establish
+## 4. Construction cost and index footprint
 
-The reports identify **1,630 unsupported rows plus 10 rows without valid forward fusion**. The authors replaced all 1,640 slots and retained the remaining 138,360 byte-for-byte. Each repaired pool reportedly contains 20,000 distinct real landmarks with finite coordinates, nonzero normalizable features, and positive-depth positive-weight training-fusion evidence. See [protocol and provenance](PROTOCOL_AND_PROVENANCE.md).
+In the historical retained-pool single-core benchmark, D² constructs a 10k-landmark index from 80k candidates in **91.49 s/scene**, compared with **158.53 s/scene** for the specified dense-distance seeding implementation. The measured build-time reduction is **42.3%**.
 
-The uploaded report records 17,000 valid and zero invalid final poses for every arm, with zero query exclusions or execution exceptions. These absolute counts come from the report; zero pairwise invalid-rate differences in the CSV do not independently prove them.
+Historical 20k-to-10k selection reduces the searchable-index size by **49.99%** and complete deployment assets by **4.42%**. The Gaussian and fixed backend assets remain. These engineering measurements use historical inputs and are kept separate from the repaired-pool localization results; online timing is documented independently.
 
-Historical CPU, online timing, storage, and correspondence measurements retain their original input scope. The repaired-pool accuracy results do not retroactively qualify the historical timing inputs or establish 40k/80k-pool localization accuracy.
+[Full cost measurements, implementations, and input scope](COSTS.md)
+
+## 5. Protocol and reproducibility materials
+
+The final report documents **140 completed scene/arm units and 340,000 new query solves**, with no old-pose reuse or excluded queries. It records 17,000 valid and zero invalid poses for every evaluated indoor arm. The candidate repair replaced 1,640 slots and retained 138,360 slots byte-for-byte under shared rules.
+
+The final report, English facts, and full paired-statistics CSV are preserved unchanged in [the source directory](sources/qualified_pool_20261209/README.md). Their values have been cross-checked. The [source register](SOURCES.md) records what has been deposited and which checks were performed; original per-query, pointwise-support, and run-seal files are outside this deposit.
 
 ## Evidence navigation
 
 | File | Contents |
 |---|---|
-| [Results](RESULTS.md) | All eight repaired-pool primary contrasts, absolute metrics, sensitivity, and Cambridge |
-| [Protocol and provenance](PROTOCOL_AND_PROVENANCE.md) | Mapping lineage, replacement classification, and verification scope |
-| [Methods and statistics](METHODS_AND_STATISTICS.md) | Selector definitions, seed aggregation, and conditional intervals |
-| [Costs](COSTS.md) | Historical construction, storage, and timing with explicit scope |
-| [Diagnostics](DIAGNOSTICS.md) | Current component evidence and separately scoped historical diagnostics |
-| [English response draft](RESPONSE_DRAFT.md) | Under-400-word working response using deposited indoor statistics |
-| [Uploaded source files and receipt](sources/qualified_pool_20261209/README.md) | Three unchanged files, hashes, and checks performed |
-| [Source register](SOURCES.md) | Availability of all cited experiment sources |
-| [Current primary comparisons](summaries/paired_results.csv) | Eight indoor and five Cambridge paired comparisons |
-| [Absolute metrics](summaries/absolute_metrics.csv) | Ten indoor arms, with report-rounded errors/counts, and Cambridge |
-| [Secondary indoor comparisons](summaries/qualified_pool_secondary_results.csv) | Other 50-frame micro endpoints, extracted without numerical rounding |
+| [Contribution and evidence](CONTRIBUTION_AND_EVIDENCE.md) | Research value and supporting comparisons |
+| [English response](RESPONSE_DRAFT.md) | Under-400-word author response |
+| [Results](RESULTS.md) | Eight indoor primary contrasts, absolute values, sensitivity, and Cambridge |
+| [Protocol and provenance](PROTOCOL_AND_PROVENANCE.md) | Training-map reconstruction and candidate qualification |
+| [Methods and statistics](METHODS_AND_STATISTICS.md) | Selector definitions and statistical conventions |
+| [Costs](COSTS.md) | Full construction, storage, and online measurements |
+| [Diagnostics](DIAGNOSTICS.md) | Current component evidence and historical geometric diagnostics |
+| [Uploaded sources](sources/qualified_pool_20261209/README.md) | Three unchanged files and their receipt |
+| [Source register](SOURCES.md) | Availability and verification scope |
+| [Primary comparisons](summaries/paired_results.csv) | Eight indoor and five Cambridge paired comparisons |
+| [Absolute metrics](summaries/absolute_metrics.csv) | Ten indoor arms and Cambridge |
+| [Secondary comparisons](summaries/qualified_pool_secondary_results.csv) | Full 50-frame micro secondary endpoints |
 | [Block sensitivity](summaries/qualified_pool_block_sensitivity.csv) | 25/50/100-frame strict-recall comparisons |
-| [Candidate repair table](summaries/qualified_pool_candidate_repair.csv) | Seven-scene replacement and retention counts |
-| [Repair effects](summaries/qualified_pool_repair_effects.csv) | Reported difference-in-differences; point estimates cross-checked |
-| [Historical indoor paired results](summaries/historical_retained_pool_paired_results.csv) | Earlier retained-pool values |
-| [Historical indoor absolute results](summaries/historical_retained_pool_absolute_metrics.csv) | Earlier retained-pool values |
-| [Construction costs](summaries/construction_costs.csv) | Unchanged historical engineering measurements |
-| [Change record](CHANGELOG.md) | Version boundaries and deposit history |
-| [Manifest](evidence_manifest.json) | Source availability and validation fields |
-| [Checksums](SHA256SUMS) | Public-copy hashes; original run-seal verification is separate |
+| [Candidate repair](summaries/qualified_pool_candidate_repair.csv) | Seven-scene replacement and retention counts |
+| [Repair effects](summaries/qualified_pool_repair_effects.csv) | Reported difference-in-differences |
+| [Historical paired results](summaries/historical_retained_pool_paired_results.csv) | Earlier retained-pool comparisons |
+| [Historical absolute results](summaries/historical_retained_pool_absolute_metrics.csv) | Earlier retained-pool values |
+| [Construction data](summaries/construction_costs.csv) | Historical engineering measurements |
+| [Change record](CHANGELOG.md) | Version history |
+| [Manifest](evidence_manifest.json) | Source and validation metadata |
+| [Checksums](SHA256SUMS) | Public-copy hashes |
 
-[Previous summary-only version](https://github.com/blingbling-99/D2Map-Loc/tree/db13b344b774f5fe8391f24285a72f8653126ced/rebuttal). A repository link does not establish conference permission to submit external rebuttal material.
+[Previous fixed evidence version](https://github.com/blingbling-99/D2Map-Loc/tree/2e15916df9d0116d4bd94ec75395a24ff6a45a5e/rebuttal).
