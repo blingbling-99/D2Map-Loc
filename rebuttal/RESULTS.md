@@ -2,47 +2,50 @@
 
 [Back to evidence index](README.md)
 
-**Source level:** author-reported aggregates. Original per-query outputs and sealed reports are not deposited in this snapshot. Sources are catalogued in [SOURCES.md](SOURCES.md).
+**Updated 9 December 2026. Source level: author-reported aggregates; underlying experiment files are not deposited.** Results below distinguish the latest repaired seven-scene candidate pools from historical retained pools and the separate Cambridge follow-up.
 
-## 1. 7-Scenes: retained candidate pools
+## 1. Latest 7-Scenes candidate-repair run
 
-These measurements use training-observation-rebuilt maps and the unified dense backend. They do **not** use the original initialization with test-image geometry. However, the later candidate audit identified 1,630/140,000 retained rows without the prescribed support evidence. Candidate qualification remains unresolved in this snapshot.
+According to the authors' completion report, all 140 scheduled cells finished, yielding 340,000 newly solved records. Old-pose reuse, missing/duplicate/extra queries, and execution exceptions were each zero. Solving finished at 10:52 and archival statistics at 10:53 on 9 December 2026 (Asia/Shanghai).
 
-All methods at a given budget use the same 20,000-candidate pool in each scene. There are seven scenes and 17,000 official queries. Baseline seed metrics are computed separately and then averaged across three fixed seeds.
+The report did not provide the invalid-final-pose count or pointwise repair classification. An absence of execution exceptions must not be interpreted as zero invalid or inaccurate poses.
 
-| Method | 10k query-weighted R@1 cm/1° |
-|---|---:|
-| D² | 58.441% |
-| k-means++ seeding | 58.576% |
-| k-means++ + Lloyd + real representatives | 58.490% |
+Each displayed budget covers all 17,000 official queries. For seeding, compute each seed's metric independently, then average the three fixed seed metrics.
 
-| Difference | Estimate [paired 95% interval], pp |
-|---|---:|
-| D² − seeding | −0.135 [−0.775, +0.504] |
-| D² − Lloyd representatives | −0.049 [−0.651, +0.571] |
-| Seeding − Lloyd representatives | +0.086 [−0.290, +0.457] |
-
-None of these intervals establishes a primary strict-recall advantage. An interval including zero does not establish equivalence or noninferiority.
-
-### Unified-backend 5k comparison
-
-| Metric | D²5k | Seeding5k, mean of three seed metrics | D² − seeding [paired 95% interval] |
+| Budget | D² R@1 cm/1° | Seeding R@1 cm/1° | D² − seeding [95% paired interval], pp |
 |---|---:|---:|---:|
-| R@1 cm/1° | 54.624% | 54.725% | −0.102 [−1.284, +1.065] pp |
-| Mean TE | 1.546 cm | 1.835 cm | −0.290 [−1.179, +0.270] cm |
-| Median TE | 0.93075 cm | 0.93112 cm | −0.00037 [−0.01806, +0.01669] cm |
+| 10k | 58.400% | 58.539% | −0.139 [−0.722, +0.441] |
+| 5k | 54.900% | 54.910% | −0.010 [−1.094, +1.092] |
 
-These are the reported **unified-backend** values. Earlier PRE_DENSE_FIX values are not substituted. The primary recall and both displayed translation-error intervals include zero.
+Neither comparison establishes strict-recall superiority. A point estimate close to zero is not an equivalence or noninferiority test.
 
-Differences are transcribed from the reported paired statistics, not recomputed by subtracting rounded absolute values. This can produce a last-decimal discrepancy in a displayed subtraction.
+### Other completed arms: numerical results pending transfer
+
+The previously frozen three-layer schedule included:
+
+- 10k main comparisons: Full20k, D², three Random seeds, three seeding seeds, and three Lloyd representative seeds;
+- 5k comparisons: D², three Random seeds, and three seeding seeds;
+- component comparisons: NoNorm10k and OneShot10k.
+
+The supplied report states that all three layers completed. The new Lloyd, Full20k, Random, component, TE/RE, failure-rate, and repair-effect estimates are not included in the received summary. This is an **availability gap in the public evidence**, not an unfinished experiment claim.
+
+### Historical indoor measurements
+
+Earlier indoor localization values remain accessible in:
+
+- [historical paired comparisons](summaries/historical_retained_pool_paired_results.csv);
+- [historical absolute metrics](summaries/historical_retained_pool_absolute_metrics.csv);
+- [the 8 December snapshot](https://github.com/blingbling-99/D2Map-Loc/blob/e66bdf6f8d088defaf3e6c22aaf51e55b6e42714/rebuttal/RESULTS.md).
+
+For example, the old 10k D²-versus-Lloyd difference of −0.049 pp [−0.651, +0.571] belongs to the earlier retained pools. It is not an estimate for the newly repaired pools. No historical Lloyd value is paired with the new D² absolute recall.
+
+The new 10k and 5k comparisons reach the same qualitative conclusion about superiority, but that does not establish that the repair itself had no effect. A paired difference-in-differences interval requires the corresponding sealed analysis.
 
 ## 2. Cambridge: repaired four-scene follow-up
 
-The scope is **KingsCollege (343 queries), ShopFacade (103), StMarysChurch (530), and OldHospital (182)**: 1,158 official queries in total. No other Cambridge scene is included.
+The scope is KingsCollege (343 queries), ShopFacade (103), StMarysChurch (530), and OldHospital (182): 1,158 official queries. This outdoor evaluation is unchanged by the new indoor run.
 
-ShopFacade and OldHospital candidate pools were repaired under the reported frozen provenance rules. This is a follow-up on repaired pools. The originally blocked four-scene statistic on the old pools remains unavailable.
-
-The main reported endpoint first computes each scene's median translation error for each seed, averages seed metrics, and weights the four scenes equally. TE uses each method's valid final poses; recall and failure rates keep every official query.
+The endpoint is the equal-scene average of each scene's median TE, computing each seed's metric before seed averaging. The primary TE analysis uses each method's valid poses; recall and failure rates keep all official queries.
 
 | Method | 10k scene-averaged median TE |
 |---|---:|
@@ -50,41 +53,34 @@ The main reported endpoint first computes each scene's median translation error 
 | k-means++ seeding | 8.654 cm |
 | Lloyd representatives | 8.594 cm |
 
-| Difference | Estimate [paired 95% interval], cm |
+| Difference | Estimate [95% paired interval], cm |
 |---|---:|
 | D² − seeding | −0.178 [−0.324, −0.065] |
 | D² − Lloyd representatives | −0.118 [−0.268, +0.023] |
 | Seeding − Lloyd representatives | +0.060 [−0.042, +0.156] |
 
-The D²-versus-seeding interval is below zero. Its magnitude is small: 0.178 cm equals 1.78 mm. The comparison with Lloyd remains inconclusive on this endpoint.
+Differences are transcribed from reported paired statistics, not recomputed from rounded absolute values. D²'s reported 0.178 cm advantage over seeding equals 1.78 mm. The Lloyd comparison remains inconclusive on this endpoint.
 
-### Common-valid-query sensitivity
+### Denominator sensitivity
 
-The intersection includes 1,128 queries valid for D², all three seeding seeds, and all three Lloyd seeds. The 30 excluded from this TE sensitivity analysis are all from StMarysChurch. They remain in full-denominator recall and failure-rate calculations.
+The intersection of D² and all three seeds of both clustering baselines contains 1,128 queries. The 30 omitted from this TE sensitivity analysis all belong to StMarysChurch; they remain in full recall and failure denominators.
 
-| D² minus comparator | Each method's valid-query set | Common-valid-query set |
+| D² minus comparator | Each method's valid queries | Common-valid queries |
 |---|---:|---:|
 | Seeding | −0.178 [−0.324, −0.065] cm | −0.165 [−0.327, −0.045] cm |
 | Lloyd representatives | −0.118 [−0.268, +0.023] cm | −0.106 [−0.262, +0.035] cm |
 
-For both comparisons, leaving out any one scene preserved the negative point-estimate direction. This does not imply that D² wins in every individual scene, nor does it create four independent replications.
+Leaving out any one scene preserved negative point estimates for both comparisons. This is a sensitivity check on the same data; it neither implies a win in each individual scene nor supplies independent replications.
 
-### Lloyd study and failure denominators
+The reported Lloyd study added 54,474 records across 21 indoor and 12 outdoor cells before the final indoor repair. Cambridge Lloyd seeds had 12, 10, and 9 invalid poses, all in StMarysChurch; each seed evaluated all 1,158 queries. The earlier 322-invalid-output total belongs to the separate 80-cell Cambridge matrix, not a single pairwise comparison or the later Lloyd cells.
 
-The reported clustering study completed 21 indoor cells and 12 outdoor cells, adding 54,474 method/seed query records. The reported checks found no missing, duplicate, extra, or execution-error records. These are the authors' run-completeness reports, not independently verified raw-log checks by this repository.
+## 3. Remaining evidence limits
 
-The three Cambridge Lloyd seeds returned 12, 10, and 9 invalid final poses, respectively, all in StMarysChurch. Each seed was evaluated on all 1,158 queries. The indoor Lloyd arm returned valid final poses for all scheduled queries.
+The public snapshot does not establish:
 
-The earlier 80-cell Cambridge matrix reported 322 invalid outputs across **all its method/seed cells**. That number is not the failure count of a single D²-versus-seeding comparison and does not include the later Lloyd cells.
-
-## 3. What this snapshot does not establish
-
-- Uniform superiority over both clustering baselines.
-- Statistical equivalence when an interval includes zero.
-- Generalization to another localization backend.
-- Localization accuracy for 40k or 80k candidate pools.
-- Fully qualified indoor candidate pools after the pending repair.
-- A causal proof that descriptor coverage alone improves geometric correspondence quality.
-
-See [methods and statistics](METHODS_AND_STATISTICS.md) for conditioning, resampling, and implementation limits.
-
+- an indoor strict-recall advantage over seeding;
+- repaired-pool indoor performance against Lloyd or Random before those values are supplied;
+- equivalence from intervals crossing zero;
+- performance on another localization backend;
+- localization accuracy at 40k/80k candidate pools;
+- independent raw verification of the authors' completed run.

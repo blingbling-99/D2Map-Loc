@@ -2,6 +2,8 @@
 
 [Back to evidence index](README.md)
 
+**Historical measurement scope, updated 9 December 2026.** The latest repaired-pool localization run is reported complete, but no new cost measurements were supplied. Every numerical cost below retains its original input and implementation scope; it is not a measurement of the newly repaired pools.
+
 ## 1. CPU construction scaling: engineering measurements
 
 **Fixed output: 10,000 landmarks.** Same single-core implementations and seven scenes. For each configuration, the reported summary takes the median of three timing repetitions, averages fixed-seed metrics, and then weights scenes equally.
@@ -43,7 +45,6 @@ The Lloyd study also reported a 1.55–3.44 s **incremental** clustering/represe
 | Full20k to D²10k complete deployment assets | approximately −4.42% | Full Gaussian and fixed backend assets remain |
 | Separate unified-backend Full20k vs GPU D²10k timing series | 229.35 vs 249.87 ms | Different comparator and implementation series; not the CPU D²-versus-seeding measurement |
 
-These indoor online measurements concern the retained candidate pools pending qualification repair.
+These indoor online measurements concern the historical retained candidate pools. They are not relabelled as measurements on the newly repaired pools.
 
 The [CSV](summaries/construction_costs.csv) contains the construction table as reported. Missing peak-memory figures at 20k/40k are left empty, not inferred or set to zero. The expanded-pool localization field is empty for 20k (not applicable) and false for 40k/80k; it does not deny the separate 20k localization evaluations.
-

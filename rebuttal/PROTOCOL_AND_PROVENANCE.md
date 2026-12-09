@@ -2,55 +2,75 @@
 
 [Back to evidence index](README.md)
 
-This record distinguishes mapping provenance, final-candidate qualification, and query execution. Success in one check does not automatically establish the others.
+**Updated 9 December 2026.** The final indoor candidate-repair run is reported complete. Original scientific files have not been deposited, so run completion and independent verification remain separate states.
 
-## Evidence stages
+## Evidence lineage
 
-| Stage | Reported state | Use in this snapshot |
+| Stage | Reported state | Current use |
 |---|---|---|
-| Original joint-SfM initialization | Test-image observations contributed to initial geometry; original run remained BLOCKED_SPLIT_LEAKAGE | Withdrawn as evidence for training-observation-only mapping; historical tail replay used only as diagnosis |
-| Seven maps rebuilt from training observations | Empty initial point sets; fixed public training-camera PGT and calibration; training-only triangulation and color recomputation | Source of the indoor retained-pool measurements |
-| Unified dense backend | Finite positive rendered-depth filtering applied consistently across comparison arms | Source of the final unified 5k values; PRE_DENSE_FIX values are not mixed in |
-| Subsequent final-candidate audit | 1,630 of 140,000 retained indoor candidate rows lacked prescribed point-level support evidence, across all seven scenes | Indoor qualification limitation explicitly retained |
-| Final indoor candidate repair | Results not yet available to this snapshot | No claims of completed repair or unchanged outcomes |
-| Cambridge candidate repair | Eight replacements in ShopFacade; 24 in OldHospital; repaired pools reported to pass positive-depth training-support checks | Four-scene follow-up results, with invalid poses retained in failure/recall denominators |
+| Original joint-SfM initialization | Test-image observations contributed geometry; original run remained BLOCKED_SPLIT_LEAKAGE | Withdrawn as training-observation-only evidence; retained for historical diagnosis |
+| Seven maps rebuilt from training observations | Empty point sets; fixed public training-camera PGT/calibration; training-only triangulation and color recomputation | Map basis for subsequent indoor evaluations |
+| Unified dense backend | Finite positive rendered-depth filtering applied consistently across arms | PRE_DENSE_FIX values are not mixed with unified values |
+| Historical final-candidate audit | 1,630 of 140,000 retained rows lacked prescribed point-level support evidence | Qualification gap of the historical retained pools |
+| Final indoor candidate-repair run | Authors report 140/140 cells and 340,000 new solutions completed and archived on 9 December | Two supplied D²-versus-seeding comparisons form the current indoor main table |
+| Raw verification of final repair | Original reports, pointwise audit, indices, and sealed hashes not deposited here | Pending file transfer and verification; no independent certification |
+| Cambridge repair | Reported replacements in ShopFacade and OldHospital, with training-support checks | Separate repaired four-scene follow-up, unchanged by the indoor update |
 
-## 1. Original-map withdrawal
+## 1. Original mapping problem and reconstruction
 
-The original audit reported 1,558,718 initialization points, including 317,018 supported only by test-image observations (20.34%). Sharing that map across selectors does not establish a training-observation-only protocol. The original blocked run was retained for audit rather than repurposed as clean training-only evidence.
+The original audit reported 1,558,718 initialization points, including 317,018 supported only by test-image observations (20.34%). A shared contaminated map is insufficient to establish a training-observation-only evaluation.
 
-## 2. Training-observation reconstruction
+The reconstructed seven-scene maps reportedly used 26,000 training images, disjoint from 17,000 official test queries. Triangulation started from empty point sets at fixed public training-camera PGT, produced 1,291,271 points, and was followed by 30,000 Gaussian training steps per map.
 
-The seven rebuilt maps reportedly used 26,000 training images and 17,000 official test queries with disjoint image lists. Triangulation started from empty point sets at fixed public training-camera PGT. The reported reconstruction contained 1,291,271 points, and each Gaussian map was trained from scratch for 30,000 steps.
+This protocol conditions on the supplied public training-camera poses and calibration. It does not assert that every upstream process generating those public poses was independently isolated from all test data.
 
-The conditioning on public training-camera PGT and calibration is explicit. This snapshot does not claim that every upstream process used to produce those public poses was itself independent of all test data.
+## 2. Historical candidate gap and latest repair status
 
-## 3. Final-candidate qualification is a separate check
+The later scaling audit reported support for all 420,000 added rows, while 1,630 of 140,000 retained prefix rows lacked the prescribed evidence. Map-initialization provenance and final-candidate support are distinct audits.
 
-The later scaling audit covered 140,000 retained prefix rows and 420,000 additional rows across seven scenes. It reported support evidence for all additional rows and a prescribed-support evidence gap for 1,630 retained rows.
+The newest completion report states that the seven-scene candidate pools were repaired and all three scheduled evaluation layers completed. It does not supply:
 
-The 1,630 rows must not all be labelled zero descriptors, absent training observations, or newly discovered test leakage without the individual classifications. A stored zero visibility count, reconstructed lack of positive-depth support, and a zero fused descriptor are different conditions.
+- how many of the 1,630 rows were resolved by metadata recovery versus replacement;
+- how many had zero descriptors or lacked positive-depth observations;
+- pointwise support tables or final pool hashes;
+- invalid-final-pose counts;
+- all new arm-level estimates.
 
-The public selector explicitly leaves zero descriptor rows at zero after normalization. The familiar unit-vector identity connecting dot products and Euclidean distance does not apply to those rows. Candidate qualification can therefore affect more than the source label of a selected landmark.
+Accordingly, this snapshot does not claim that all 1,630 rows were replaced, were zero descriptors, had no training observations, or represented new test-image leakage.
 
-The final repair needs to distinguish metadata recovery from actual candidate replacement. No repair classification or new accuracy result has been received for this public snapshot.
+The public selector leaves zero descriptors at zero after normalization. They are not unit vectors; standard dot-product/Euclidean farthest-first equivalence must be conditioned on unit norm.
 
-## 4. Cambridge follow-up
+## 3. Completion report received
 
-The repaired four-scene evaluation includes KingsCollege, ShopFacade, StMarysChurch, and OldHospital. The reported repairs replaced eight ShopFacade candidates and 24 OldHospital candidates using frozen support rules, and rebuilt aligned indices and features as required.
+| Field | Author-reported value |
+|---|---:|
+| Scheduled cells completed | 140 / 140 |
+| Newly solved query records | 340,000 |
+| Old-pose reuse | 0 |
+| Missing / duplicate / extra queries | 0 / 0 / 0 |
+| Execution exceptions | 0 |
+| Invalid final poses | Not supplied |
+| Solve completion | 2026-12-09 10:52, Asia/Shanghai |
+| Statistics and archive completion | 2026-12-09 10:53, Asia/Shanghai |
 
-OldHospital's earlier 2,184 records on the old pool remain audit-only. The repaired 20-cell evaluation generated 3,640 records. Repaired-pool results are not retroactively labelled as a completed result on the original blocked pool.
+Completeness and numerical pose validity are different properties. The reported zero execution-exception count does not imply zero invalid or inaccurate final poses.
 
-## 5. Version boundaries
+## 4. Cambridge scope
 
-Do not combine:
-- original-map outputs and rebuilt-map outputs;
-- PRE_DENSE_FIX and unified-backend results;
-- historical retained-pool outputs and future qualification-repair outputs;
-- 20k-pool localization quality and 80k-pool construction times as one measured configuration;
-- a different index's build time with an old index's localization quality without verifying the effective ordered inputs.
+The repaired follow-up contains four named scenes only. Eight ShopFacade and 24 OldHospital candidate replacements were reported under frozen support rules. OldHospital's original 2,184 records remain audit-only; the repaired 20-cell evaluation added 3,640 records.
 
-Source row numbers alone do not establish input equality after candidate replacement. Effective identities, row order, descriptor and XYZ arrays, map, frontend, backend, and randomness must match before reuse is claimed.
+The four-scene follow-up is not relabelled as the originally unavailable old-pool statistic. Its values and validity denominators remain unchanged in the present update.
 
-The source report hashes and run-level receipts are not deposited here. The public [SHA256SUMS](SHA256SUMS) covers the current summary files only.
+## 5. Preserve version boundaries
 
+The final indoor repair does not retroactively change:
+
+- original BLOCKED_SPLIT_LEAKAGE records;
+- PRE_DENSE_FIX results;
+- historical retained-pool Lloyd, ablation, correspondence, or timing results;
+- the provenance of prefixes used in the 80k construction benchmark;
+- the separate Cambridge evaluation.
+
+New accuracy cannot be paired with old construction or online timing as one measured configuration without matching effective inputs and implementation. Source row numbers alone cannot establish equality after candidate replacement.
+
+The [8 December snapshot](https://github.com/blingbling-99/D2Map-Loc/tree/e66bdf6f8d088defaf3e6c22aaf51e55b6e42714/rebuttal) remains available. Public-file checksums identify the current publication bytes, not the source experiment seals.

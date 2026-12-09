@@ -22,7 +22,7 @@ plt.rcParams.update(
         "xtick.labelsize": 10,
         "ytick.labelsize": 11,
         "svg.fonttype": "none",
-        "svg.hashsalt": "d2map-author-reported-20261208",
+        "svg.hashsalt": "d2map-author-reported-20261209",
     }
 )
 
@@ -41,15 +41,14 @@ fig.suptitle(
 fig.text(
     0.065,
     0.901,
-    "Snapshot: 8 December 2026  ·  Points and intervals transcribed from author-reported summaries",
+    "Snapshot: 9 December 2026  ·  Points and intervals transcribed from author-reported summaries",
     fontsize=10.5,
     color=GRAY,
 )
 
 left = [
-    ("10k vs seeding", -0.135, -0.775, 0.504),
-    ("10k vs Lloyd", -0.049, -0.651, 0.571),
-    ("5k vs seeding", -0.102, -1.284, 1.065),
+    ("10k vs seeding", -0.139, -0.722, 0.441),
+    ("5k vs seeding", -0.010, -1.094, 1.092),
 ]
 right = [
     ("Seeding · own valid", -0.178, -0.324, -0.065),
@@ -95,6 +94,8 @@ for ax, rows in zip(axes, (left, right)):
             va="top",
             fontsize=9.5,
             color="#343e47",
+            bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.6},
+            zorder=4,
         )
 
 axes[0].set_xlim(-1.5, 1.5)
@@ -103,7 +104,7 @@ axes[0].set_title("7-Scenes · strict recall", loc="left", pad=31, fontweight="b
 axes[0].text(
     0,
     1.035,
-    "Retained pools; candidate qualification pending",
+    "Qualified-pool run complete (author-reported)",
     transform=axes[0].transAxes,
     fontsize=10,
     color=GRAY,
@@ -130,20 +131,22 @@ axes[1].set_xlabel(
 )
 
 notes = [
-    "Bars: reported paired 95% bootstrap intervals. Baseline metrics are computed per seed, then averaged over three fixed seeds.",
-    "7-Scenes: 17,000 queries, within-sequence blocks. Cambridge: equal scene weights, whole-sequence resampling.",
+    "Bars: reported paired 95% intervals. Baseline metrics are computed per seed, then averaged over three fixed seeds.",
+    "7-Scenes: 17,000 queries per budget. Remaining qualified-pool comparison values have not yet been supplied.",
+    "Cambridge: equal scene weights and whole-sequence resampling; its four-scene results are unchanged in this update.",
     "Cambridge common-valid: 1,128 shared queries. All 1,158 queries remain in recall and failure-rate denominators.",
-    "Author-reported aggregates redrawn for this summary. Original raw artifacts are not deposited; no experiment was recomputed for this figure.",
+    "Author-reported aggregates redrawn. Original raw artifacts are not deposited; no experiments or bootstrap intervals were recomputed here.",
 ]
-for y, note in zip((0.160, 0.125, 0.090, 0.055), notes):
+for y, note in zip((0.180, 0.145, 0.110, 0.075, 0.040), notes):
     fig.text(0.065, y, note, ha="left", va="center", fontsize=9.5, color=GRAY)
 
 fig.savefig(
     OUT / "paired_differences.svg",
     format="svg",
-    metadata={"Date": "2026-12-08", "Creator": "Matplotlib; author-reported aggregate summary redraw"},
+    metadata={"Date": "2026-12-09", "Creator": "Matplotlib; author-reported aggregate summary redraw"},
 )
 fig.savefig(OUT / "paired_differences.png", format="png", dpi=180)
 plt.close(fig)
 print(OUT / "paired_differences.svg")
 print(OUT / "paired_differences.png")
+

@@ -2,7 +2,7 @@
 
 [Back to evidence index](README.md)
 
-All indoor diagnostics in this snapshot concern the retained candidate pools unless explicitly labelled as original-map replay. Source qualification is still pending, and the underlying per-query diagnostic files are not deposited.
+All numerical indoor diagnostics below concern the historical retained candidate pools unless explicitly labelled as original-map replay. The final candidate-repair run is now reported complete, but its new diagnostic and component estimates have not been supplied. Underlying per-query files are not deposited.
 
 ## 1. Ground-truth consistency and PnP inliers are different
 
@@ -35,13 +35,12 @@ Both intervals include zero. This does not establish that dense refinement hides
 | OneShot10k | +1.600 [+0.588, +2.612] |
 | RandomInit-DD10k | −0.129 [−0.629, +0.351] |
 
-Normalization and iterative-update gains were reported on the retained pools. Their interpretation must be revisited after candidate qualification, particularly where zero or unsupported descriptors may affect the selection trajectory. The mean-opposed initialization did not establish a strict-recall advantage over random initialization.
+Normalization and iterative-update gains were reported on the retained pools. Their interpretation requires the corresponding newly repaired-pool estimates, particularly where zero or unsupported descriptors may affect the selection trajectory. The mean-opposed initialization did not establish a strict-recall advantage over random initialization.
 
-No future repair result is assumed here.
+The NoNorm and OneShot calculations in the final repair matrix are reported complete; their new values await transfer. The historical numbers above are not reused as their results. The historical RandomInit arm was not part of the final three-layer repair schedule.
 
 ## 4. Historical tail replay
 
 The original-map extreme failures were reproduced in historical replay. In the Stairs case, 546 dense inliers covered one query pixel; in the Heads case, 1,104 inliers covered three query pixels. Those observations expose a geometric degeneracy in the inlier distribution; they do not establish a complete diagnosis of every extreme solution.
 
 The extreme queries remained in their respective full evaluations. Their historical outputs are not mixed into the repaired-map performance tables. The unified dense backend includes finite positive-depth filtering, but that is not a claim that all forms of correspondence degeneracy have been eliminated.
-

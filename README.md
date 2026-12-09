@@ -11,10 +11,11 @@ Gaussian representation, and the localization backend unchanged.
 ## Rebuttal evidence snapshot
 
 This documentation branch includes the [rebuttal evidence summary](rebuttal/README.md)
-prepared on **8 December 2026**. It contains author-reported aggregate results,
+updated on **9 December 2026**. It contains author-reported aggregate results,
 comparison limits, and a status list for source artifacts. Original per-query
 records and sealed run manifests have not yet been deposited in this branch.
-The 7-Scenes candidate-qualification repair is still pending in this snapshot.
+The authors report the 7-Scenes candidate-repair run complete. Two new strict-recall
+comparisons are published; the remaining arm-level values and source files await deposit.
 
 The implementation remains the **core method only**. This branch additionally
 publishes a documented aggregate evidence snapshot. It does not redistribute
@@ -28,6 +29,7 @@ Given map descriptors `D` with shape `[N, d]`, D²Map-Loc:
 2. Selects the row least aligned with the normalized global descriptor mean.
 3. Repeatedly adds the unselected row with the smallest maximum cosine
    similarity to the selected set.
+
 4. Uses the resulting indices to subset descriptors and XYZ coordinates
    jointly, preserving their original identities and values.
 
