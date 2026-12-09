@@ -1,0 +1,9 @@
+comparison,metric,unit,historical_estimate,historical_ci_low,historical_ci_high,repaired_estimate,repaired_ci_low,repaired_ci_high,change_estimate,change_ci_low,change_ci_high,source_file,precision,verification_level
+D²10k − KMeansPP10k,R@1cm_1deg,percentage_point,-0.135,-0.775,+0.504,-0.139,-0.722,+0.441,-0.004,-0.657,+0.635,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only
+D²10k − Lloyd10k,R@1cm_1deg,percentage_point,-0.049,-0.651,+0.571,-0.239,-0.857,+0.384,-0.190,-0.765,+0.386,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only
+D²10k − Random10k,R@1cm_1deg,percentage_point,+0.453,-0.343,+1.253,+0.214,-0.594,+1.024,-0.239,-0.616,+0.157,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only
+D²10k − Full20k,R@1cm_1deg,percentage_point,-2.494,-3.282,-1.724,-2.682,-3.471,-1.917,-0.188,-0.559,+0.206,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only
+D²5k − KMeansPP5k,R@1cm_1deg,percentage_point,-0.102,-1.284,+1.065,-0.010,-1.094,+1.092,+0.092,-0.863,+1.049,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only
+D²5k − Random5k,R@1cm_1deg,percentage_point,+1.094,-0.294,+2.506,+1.271,-0.100,+2.659,+0.176,-0.473,+0.851,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only
+D²10k − NoNorm10k,R@1cm_1deg,percentage_point,+9.118,+7.406,+10.912,+8.694,+6.988,+10.459,-0.424,-0.935,+0.100,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only
+D²10k − OneShot10k,R@1cm_1deg,percentage_point,+1.600,+0.588,+2.612,+1.471,+0.482,+2.482,-0.129,-0.529,+0.282,FINAL_REPORT.md,as_reported_rounded,point_change_cross_checked_with_csv_change_CI_report_only

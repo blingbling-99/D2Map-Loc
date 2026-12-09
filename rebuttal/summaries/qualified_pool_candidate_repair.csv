@@ -1,0 +1,8 @@
+scene,unsupported_B,B_zero_descriptors,B_nonzero_descriptors,C_no_valid_forward_fusion,C_nonzero_descriptors,C_zero_descriptors,replaced_slots,unchanged_slots,qualified_unique_landmarks,source_file,verification_level
+heads,683,555,128,5,1,4,688,19312,20000,FINAL_REPORT.md,report_table_transcription
+chess,46,1,45,0,0,0,46,19954,20000,FINAL_REPORT.md,report_table_transcription
+fire,77,16,61,1,0,1,78,19922,20000,FINAL_REPORT.md,report_table_transcription
+office,8,0,8,0,0,0,8,19992,20000,FINAL_REPORT.md,report_table_transcription
+pumpkin,51,1,50,0,0,0,51,19949,20000,FINAL_REPORT.md,report_table_transcription
+redkitchen,31,1,30,1,1,0,32,19968,20000,FINAL_REPORT.md,report_table_transcription
+stairs,734,53,681,3,3,0,737,19263,20000,FINAL_REPORT.md,report_table_transcription

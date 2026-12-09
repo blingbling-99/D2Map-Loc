@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "source": "author_uploaded_report_and_statistics_files",
+  "run_id": "rebuttal_d2map_qualified_pool_20261208_084606",
+  "files": [
+    {
+      "filename": "FINAL_REPORT.md",
+      "byte_size": 6480,
+      "sha256_received_file": "a93530abf192e2276c45574e5a74dc1b91f0a5d3b0a5de3f5cd32ff7729e89b4",
+      "sha256_public_copy": "a93530abf192e2276c45574e5a74dc1b91f0a5d3b0a5de3f5cd32ff7729e89b4",
+      "byte_identical_copy": true,
+      "redacted": false,
+      "original_run_seal_sha256": null,
+      "match_to_original_run_seal_verified": false
+    },
+    {
+      "filename": "REBUTTAL_FACTS_EN.md",
+      "byte_size": 3022,
+      "sha256_received_file": "1caf3f520d47a886c8774405b5de135f1aa2704ba62508e9e0d52baa14ab5ccf",
+      "sha256_public_copy": "1caf3f520d47a886c8774405b5de135f1aa2704ba62508e9e0d52baa14ab5ccf",
+      "byte_identical_copy": true,
+      "redacted": false,
+      "original_run_seal_sha256": null,
+      "match_to_original_run_seal_verified": false
+    },
+    {
+      "filename": "PAIRED_COMPARISONS.csv",
+      "byte_size": 693020,
+      "sha256_received_file": "444bf6372cbcc18463245841af0fd2e26a8ebbc73d867f6f101a91bbf31426ed",
+      "sha256_public_copy": "444bf6372cbcc18463245841af0fd2e26a8ebbc73d867f6f101a91bbf31426ed",
+      "byte_identical_copy": true,
+      "redacted": false,
+      "original_run_seal_sha256": null,
+      "match_to_original_run_seal_verified": false
+    }
+  ],
+  "uploaded_csv_rows": 4608,
+  "uploaded_csv_columns": 15,
+  "csv_duplicate_keys": 0,
+  "csv_nonfinite_estimates_or_endpoints": 0,
+  "primary_comparisons_cross_checked": 8,
+  "candidate_repair_counts_cross_checked_between_reports": true,
+  "invalid_count_source": "Absolute valid/invalid table in FINAL_REPORT.md; differences in CSV do not independently establish absolute counts.",
+  "run_seal_received": false,
+  "per_query_records_received": false,
+  "pointwise_support_files_received": false,
+  "bootstrap_recomputed_from_query_records": false,
+  "difference_in_differences_csv_received": false,
+  "repair_effect_point_estimates_cross_checked": true,
+  "repair_effect_interval_source": "FINAL_REPORT.md and REBUTTAL_FACTS_EN.md; not independently recomputed",
+  "raw_experiment_verification_status": "not_performed_missing_query_support_and_seal_files"
+}

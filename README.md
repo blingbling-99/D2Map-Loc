@@ -10,16 +10,19 @@ Gaussian representation, and the localization backend unchanged.
 
 ## Rebuttal evidence snapshot
 
-This documentation branch includes the [rebuttal evidence summary](rebuttal/README.md)
-updated on **9 December 2026**. It contains author-reported aggregate results,
-comparison limits, and a status list for source artifacts. Original per-query
-records and sealed run manifests have not yet been deposited in this branch.
-The authors report the 7-Scenes candidate-repair run complete. Two new strict-recall
-comparisons are published; the remaining arm-level values and source files await deposit.
+This documentation branch includes the [rebuttal evidence](rebuttal/README.md)
+updated on **9 December 2026**. The qualified-pool final report, English facts,
+and complete paired-statistics CSV are now [deposited unchanged](rebuttal/sources/qualified_pool_20261209/README.md).
+The reports and statistical tables have been cross-checked. The evidence pages
+include all eight indoor primary contrasts, component ablations, Cambridge
+follow-up results, historical measurements, and their respective scope.
 
-The implementation remains the **core method only**. This branch additionally
-publishes a documented aggregate evidence snapshot. It does not redistribute
-7-Scenes, ULF-Loc, pretrained weights, Gaussian maps, or evaluation caches.
+Per-query outputs, pointwise candidate-support records, and the original run seal
+are not part of this deposit. The source-file checks do not independently
+reproduce the experiment.
+
+The implementation remains the **core method only**. No dataset images,
+pretrained weights, Gaussian maps, or localization caches are redistributed.
 
 ## Method
 

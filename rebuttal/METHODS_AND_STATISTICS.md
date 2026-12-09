@@ -11,13 +11,13 @@
 
 The earlier Lloyd study reported on 7 December, before the final indoor candidate repair, involved 33 clusterings, converging in 5–12 iterations. After representative projection, its pool-wide nearest-representative squared-distance objective decreased by 9.08%–17.24% relative to seeding. Its localization comparisons concern the historical indoor pools and the separate Cambridge follow-up; they are not results of the newly repaired indoor pools.
 
-The exact experimental source commits, package versions, k-means++ local-trial setting, seed identifiers, and run receipts are not included in this snapshot. Public-core code is available at [selector.py](../d2map_loc/selector.py); it is not automatically a certificate of the experimental implementation revision.
+The uploaded final-run facts specify stochastic selector seeds 0, 1, and 2. Exact experimental source commits, package versions, the k-means++ local-trial setting, and detailed run receipts are not included in this deposit. Public-core code is available at [selector.py](../d2map_loc/selector.py); it is not automatically a certificate of the experimental implementation revision.
 
 ## Relationship to farthest-first
 
 For unit vectors, minimizing the maximum selected-vector dot product is equivalent to maximizing the distance to the nearest selected vector. This is an application of the classical farthest-first rule. The mean-opposed first center and fixed tie-breaking make a particular implementation reproducible under fixed numerical conditions; they do not establish a new k-center approximation theorem.
 
-The public core keeps zero descriptors at zero. Those rows are not unit vectors. The unit-vector equivalence must not be extended to all retained rows without qualification.
+The generic public core keeps zero descriptors at zero, so they are not unit vectors. The newly repaired pools are reported to contain only nonzero normalizable descriptors. For those descriptors, the unit-vector equivalence applies after normalization; this does not make the historical zero-feature rows unit vectors.
 
 Relevant original sources:
 
@@ -26,14 +26,18 @@ Relevant original sources:
 
 ## 7-Scenes aggregation and intervals
 
-**9 December update:** The supplied final-run summary establishes all-query recall, three-seed metric averaging for seeding, and paired 95% intervals. The 50-frame/10,000-resample scheme below was the previously frozen protocol; its implementation in the newly sealed output has not yet been independently checked here. Current CSVs therefore label the new intervals as author-reported rather than claiming raw recomputation.
+The uploaded final report, English facts, and paired-statistics CSV agree on the following conventions. These describe the received statistical output; raw query/bootstrap computation has not been independently rerun here.
 
 - All 17,000 official queries enter the primary strict-recall denominator.
-- The displayed primary endpoint is query-weighted R@1 cm/1°.
-- Each stochastic seed's metric is computed first; the three fixed seed metrics are then averaged.
-- The previously frozen and historical reporting protocol uses common resampled queries across comparison arms, 50-frame blocks within sequences, and 10,000 bootstrap repetitions. The new output configuration remains to be checked from its sealed files.
-- These intervals are conditional on the evaluated scenes, maps, candidate pools, and fixed seeds. They do not integrate uncertainty over all possible rebuilt maps or selector seeds.
-- Invalid poses and complete-query coverage are reported separately. A valid numerical pose is not necessarily an accurate pose.
+- The primary endpoint is query-micro R@1 cm/1°.
+- Each stochastic method's metric is computed independently for seeds 0, 1, and 2 before equal seed averaging.
+- Main intervals use 10,000 common resamples of 50-frame blocks within sequences. The uploaded CSV records bootstrap RNG seed 20261203.
+- Sensitivity intervals use 25- and 100-frame blocks. The frozen 50-frame setting remains primary even when a sensitivity interval changes its zero-crossing conclusion.
+- Intervals condition on the evaluated scenes, maps, candidate pools, and fixed seeds. They do not integrate uncertainty over arbitrary map reconstructions or selector seeds.
+- Invalid poses remain recall failures; TE/RE and their tails use valid poses. Absolute valid/invalid counts come from the final report, not from the pairwise invalid-rate differences alone.
+- The repair-effect point estimates are cross-checked against historical/repaired contrasts. Their difference-in-differences intervals are report-derived; the separately named source CSV and raw queries were not uploaded.
+
+The uploaded paired CSV has 4,608 unique rows spanning eight contrasts, historical/repaired pools, query-micro/scene-equal/per-scene scopes, three block lengths, and the supplied endpoints. Not every tail endpoint is present at every block length; missing cells are not inferred.
 
 ## Cambridge aggregation and intervals
 
@@ -51,4 +55,4 @@ A paired interval spanning zero does not prove equality or noninferiority. The r
 
 A smaller descriptor-space clustering objective is not automatically a smaller pose error. PnP inliers are also distinct from correspondences verified against ground-truth reprojections.
 
-Figures and CSVs in this repository redraw or transcribe reported aggregates. They do not recompute a bootstrap distribution from raw query records.
+The source CSV is preserved unchanged; derived tables extract its estimates or transcribe report-rounded absolute values. Figure scripts read the deposited indoor statistics and the separately scoped Cambridge summaries. No bootstrap distribution is recomputed from raw query records.

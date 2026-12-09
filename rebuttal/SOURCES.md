@@ -2,60 +2,47 @@
 
 [Back to evidence index](README.md)
 
-**Updated 9 December 2026.** Final indoor solving is author-reported complete. The original files remain unavailable in this repository; completion and artifact verification are separate statuses.
+**Updated 9 December 2026.** Three files from the completed qualified-pool run are now deposited unchanged. The other source families remain available only as previously supplied summaries.
 
-## Current source level
+## Source register
 
-All numerical summaries in this snapshot were supplied by the authors in their reported experiment updates. Original experiment files have not yet been copied into this repository. The public CSVs are **new transcriptions**, not byte-identical copies of the sealed CSVs.
-
-| Source ID | Reported experiment material | Original files deposited here? |
+| Source ID | Experiment material | Deposited material |
 |---|---|---|
-| S01 | Unified-backend 7-Scenes 5k summary, reported 6 December 2026; includes main_query_micro_final_unified_backend.csv and 5k paired results | No |
-| S02 | CPU build/quality bridge, repaired OldHospital/four-scene Cambridge follow-up, and sparse-to-final analysis; reported 6 December 2026; FINAL_EXTENSION_REPORT.md, QUALITY_COST_TABLE.csv, SPARSE_DENSE_EFFECTS.csv | No |
-| S03 | Full Lloyd representative study, reported 7 December 2026; FULL_CLUSTERING_REPORT.md, PAIRED_COMPARISONS.csv, per-scene/seed/query outputs | No |
-| S04 | CPU scaling and Cambridge validity sensitivity, reported 8 December 2026; FINAL_REPORT.md, SCALABILITY_REPORT.md, CONSTRUCTION_TIMINGS.csv, CAMBRIDGE_VALIDITY_SENSITIVITY.csv, CAMBRIDGE_LEAVE_ONE_SCENE_OUT.csv | No |
-| S05 | Training-observation rebuild, original initialization audit, and historical dense-tail replay reports | No |
-| S06 | Normalization, one-shot, and initialization component results; reported 6 December 2026 | No |
-| S07 | Qualified-pool run completion and two paired recall comparisons, reported 9 December 2026; QUALIFIED_POOL_EVIDENCE.zip, FINAL_REPORT.md, REBUTTAL_FACTS_EN.md, PAIRED_COMPARISONS.csv | No |
+| S01 | Unified-backend 7-Scenes 5k, reported 6 December | Summary only |
+| S02 | CPU quality/cost bridge, repaired Cambridge follow-up, sparse-to-final analysis, reported 6 December | Summary only |
+| S03 | Earlier Lloyd representative study, reported 7 December | Summary only; historical indoor pools and separate Cambridge |
+| S04 | CPU scaling and Cambridge validity sensitivity, reported 8 December | Summary only |
+| S05 | Training-observation rebuild, original initialization audit, historical tail replay | Summary only |
+| S06 | Earlier component and initialization results | Summary only; current NoNorm/OneShot use S07 |
+| **S07** | **Final qualified-pool evaluation, reported 9 December** | **FINAL_REPORT.md, REBUTTAL_FACTS_EN.md, PAIRED_COMPARISONS.csv** |
 
-The authors reported successful run checks and archival hashes for these studies. This repository does not independently certify those claims until the underlying records and seals are deposited and checked.
+Open the [S07 source directory](sources/qualified_pool_20261209/README.md) for original uploaded files, byte sizes, SHA-256 values, and the upload receipt.
 
-## What has been checked for this public package
+## Checks performed for S07
 
-- Each reported comparison has an explicit direction, metric, unit, scope, and source label.
-- Displayed differences and intervals are consistent between the summary CSVs, tables, and plot where displayed.
-- Missing underlying artifact hashes remain null; no experiment hash has been fabricated.
-- Public-package SHA-256 values identify the files in this snapshot. They do not certify original training data, maps, indices, or query outputs.
-- No reviewer identities, review screenshots, private editor URLs, local service links, or machine credentials are included.
+- Preserved each received attachment byte-for-byte, including CSV line endings.
+- Parsed 4,608 paired-statistic rows with 15 columns and unique comparison/scope/block/pool/metric keys.
+- Checked finite estimates/endpoints and the reported 10,000 finite draws for every row.
+- Matched all eight repaired-pool primary contrasts across the CSV, final report, and English facts.
+- Checked candidate-classification totals across the two reports.
+- Checked repair-effect point estimates by subtracting historical and repaired contrasts on the same endpoint.
+- Kept report-only difference-in-differences intervals distinct from independently computed intervals.
+- Inspected the deposited text for private absolute paths, local service links, and credentials.
 
-## Deposit the underlying evidence
+The original run seal, pointwise support files, raw per-query outputs, source indices, full environment records, and separate difference-in-differences CSV are not part of this three-file upload. No claim is made that these checks independently reproduce the experiments or verify the original run seal.
 
-A useful deposit contains selected, relevant scientific records rather than an entire experiment directory:
+## Public tables and figures
 
-1. Final reports and decision/scope records for the cited runs.
-2. Per-scene, per-seed, and paired-comparison CSVs.
-3. Per-query scientific outputs with dataset-relative query identifiers and error/validity fields.
-4. Official split inventories, candidate qualification tables, pool/index receipts, and applicable source audits.
-5. Software/environment versions, seed identifiers, backend configuration, and original run seals.
-6. Timing logs with measurement boundaries, repetition aggregation, and resource-contention exclusions explained.
+The files under summaries/ are derived extracts or transcriptions with explicit source labels. They are not all byte-identical copies of the experiment's own summary tables. The source CSV itself is copied unchanged under sources/qualified_pool_20261209/.
 
-Before publication, inspect exported files for private machine paths, account identifiers, credentials, and unpublished review text. Dataset images, pretrained models, and Gaussian maps are outside this aggregate-summary deposit.
+For S07, primary estimates retain CSV precision; absolute metrics and repair-effect intervals retain the precision of the final report. Cambridge values retain their previous author-reported source status. Figure scripts read the deposited CSV for indoor estimates and the existing summary CSV for Cambridge.
 
-For every deposited artifact, record:
+In derived CSVs, underlying_artifacts_available=true for S07 means the cited report/statistical source is deposited. It does not mean that per-query records or pointwise support files are available. The verification_level and manifest make that distinction explicit.
 
-- dataset, scene scope, method/seed/budget, and protocol version;
-- original source filename and original run identifier without private absolute paths;
-- original byte size and SHA-256 from the sealed record;
-- deposited filename, byte size, and SHA-256;
-- whether the deposited bytes are original or a redacted export;
-- the exact checks performed and any unresolved mismatch.
+## Hash interpretation and future deposits
 
-If redaction changes bytes, preserve the distinction between the original sealed hash and the public export hash. Do not describe a redacted file as byte-identical to the original.
+The uploaded-file and public-copy hashes identify those received bytes. They do not substitute for the original run's sealed manifest. No run-seal hash has been invented.
 
-## Depositing the completed final candidate-repair output
+If further scientific files are deposited, record their original source names, run identifier, byte sizes, original sealed hashes where provided, public-copy hashes, and checks actually performed. Any redaction must be disclosed and must not be described as a byte-identical copy.
 
-The run is reported complete, with no old-pose reuse. The detailed repair classification, original completed matrix, input identities, arm-level results, and seals still need deposit. Publish any newly verified information as a new version, retaining the current and historical commits.
-
-For any separate reuse claim, an unchanged row number is insufficient to certify equality if its candidate contents have changed. Do not combine new quality results with unrelated old timing results.
-
-A confirmed result deposit should update evidence_manifest.json, the source table, and the public checksums. Only upgrade a verification status for checks actually completed.
+Original historical snapshots remain in Git history. No reviewer identities, private review text, editor credentials, or dataset imagery are included in this evidence package.

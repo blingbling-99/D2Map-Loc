@@ -2,7 +2,22 @@
 
 [Back to evidence index](README.md)
 
+## 9 December 2026 — three source files deposited and full primary table added
+
+- Preserved the received FINAL_REPORT.md, REBUTTAL_FACTS_EN.md, and 4,608-row PAIRED_COMPARISONS.csv unchanged, with received/public-copy SHA-256 values.
+- Expanded the indoor main table from two to eight contrasts. Added the repaired-pool Lloyd, Random, Full20k, NoNorm, and OneShot results without substituting historical values.
+- Added report-rounded absolute metrics for all ten arms, 25/50/100-frame strict-recall sensitivity, secondary endpoints, candidate-repair counts, and report-derived repair-effect intervals.
+- Confirmed the report's 1,640 replacements: 1,630 B rows plus 10 C rows; 632 exact-zero and 1,008 nonzero features. The remaining 138,360 slots were reportedly preserved byte-for-byte.
+- Replaced the previously unknown invalid-pose field with the report's absolute zero count, explicitly retaining the distinction from pairwise invalid-rate differences.
+- Updated both figures and the under-400-word response. The current components support normalization and iterative updates; the new Lloyd comparison remains inconclusive.
+- Preserved Cambridge results and historical cost inputs. No new localization, bootstrap recomputation, or pointwise provenance verification was performed here.
+- The original run seal, raw per-query records, and pointwise-support files remain absent. Received-file hash checks do not substitute for checking those materials.
+
+[Previous summary-only snapshot](https://github.com/blingbling-99/D2Map-Loc/tree/db13b344b774f5fe8391f24285a72f8653126ced/rebuttal).
+
 ## 9 December 2026 — reported final indoor candidate-repair completion
+
+Historical entry for the earlier summary-only version. Its availability statements are superseded by the source deposit above.
 
 ### Added
 
