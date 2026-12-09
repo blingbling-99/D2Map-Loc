@@ -16,7 +16,10 @@ Cambridge follow-up, and measured offline construction costs.
 
 The [contribution guide](rebuttal/CONTRIBUTION_AND_EVIDENCE.md) connects these
 results to budgeted Gaussian-map localization. The [author response](rebuttal/RESPONSE_DRAFT.md)
-summarizes the findings within 400 words. The final indoor report, English facts,
+now addresses the reviewers by anonymous code within 400 words, including the
+evidence URL. The [detailed reviewer guide](rebuttal/REVIEWER_RESPONSES.md) maps each
+question to its evidence; the [plain-text response](rebuttal/RESPONSE_SUBMISSION.txt)
+is ready to copy. The final indoor report, English facts,
 and complete paired-statistics CSV are [deposited unchanged](rebuttal/sources/qualified_pool_20261209/README.md),
 with source and measurement scope documented alongside the results.
 

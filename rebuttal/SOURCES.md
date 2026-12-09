@@ -45,4 +45,6 @@ The uploaded-file and public-copy hashes identify those received bytes. They do 
 
 If further scientific files are deposited, record their original source names, run identifier, byte sizes, original sealed hashes where provided, public-copy hashes, and checks actually performed. Any redaction must be disclosed and must not be described as a byte-identical copy.
 
-Original historical snapshots remain in Git history. No reviewer identities, private review text, editor credentials, or dataset imagery are included in this evidence package.
+Original historical snapshots remain in Git history. The reviewer-addressed response and guide use anonymous reviewer codes and author-written paraphrases of their questions, as requested by the author. Full review text, original review screenshots, reviewers' real identities, editor credentials, and dataset imagery are not deposited.
+
+The numerical-safeguard explanation links the inspected public selector revision and official PyTorch documentation. The related-work explanation links the SplatLoc authors' project and the official CVPR SceneSqueezer paper. These are external method references, not additional experiment artifacts or matched localization comparisons.

@@ -6,6 +6,10 @@ D²Map-Loc selects existing descriptor/XYZ pairs offline to meet a searchable-la
 
 **Evaluation protocol.** The indoor results use maps rebuilt from training-image observations at fixed public training-camera poses and calibration, replacing the original joint-SfM initialization that included test-image geometry. All selectors within each scene share the repaired, qualified candidate pool.
 
+## Responses by reviewer
+
+The [396-word author response](RESPONSE_DRAFT.md) labels which concerns it addresses for 85AD, 284F, 0D18, 661E and 4C1F. The [detailed reviewer guide](REVIEWER_RESPONSES.md) connects each question to the corresponding answer and evidence. A [plain-text submission copy](RESPONSE_SUBMISSION.txt) includes the GitHub evidence URL.
+
 ## Evidence at a glance
 
 | Research question | Measured evidence | Contribution supported |
@@ -80,7 +84,9 @@ The final report, English facts, and full paired-statistics CSV are preserved un
 | File | Contents |
 |---|---|
 | [Contribution and evidence](CONTRIBUTION_AND_EVIDENCE.md) | Research value and supporting comparisons |
-| [English response](RESPONSE_DRAFT.md) | Under-400-word author response |
+| [English response](RESPONSE_DRAFT.md) | 396-word response with reviewer-group labels and GitHub URL |
+| [Plain-text response](RESPONSE_SUBMISSION.txt) | Submission body only |
+| [Reviewer-specific answers](REVIEWER_RESPONSES.md) | Question-to-evidence map, definitions, initialization, related work and measurement scopes |
 | [Results](RESULTS.md) | Eight indoor primary contrasts, absolute values, sensitivity, and Cambridge |
 | [Protocol and provenance](PROTOCOL_AND_PROVENANCE.md) | Training-map reconstruction and candidate qualification |
 | [Methods and statistics](METHODS_AND_STATISTICS.md) | Selector definitions and statistical conventions |
@@ -101,4 +107,4 @@ The final report, English facts, and full paired-statistics CSV are preserved un
 | [Manifest](evidence_manifest.json) | Source and validation metadata |
 | [Checksums](SHA256SUMS) | Public-copy hashes |
 
-[Previous fixed evidence version](https://github.com/blingbling-99/D2Map-Loc/tree/2e15916df9d0116d4bd94ec75395a24ff6a45a5e/rebuttal).
+[Previous fixed evidence version](https://github.com/blingbling-99/D2Map-Loc/tree/9bf2b63b2e57b9bfac8364e8495990ac048507db/rebuttal).

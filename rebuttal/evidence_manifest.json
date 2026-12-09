@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "d2map-rebuttal-2026-12-09-contribution-presentation-v4",
+  "snapshot_id": "d2map-rebuttal-2026-12-09-reviewer-addressed-v5",
   "snapshot_date": "2026-12-09",
   "date_timezone": "Asia/Shanghai",
   "repository": "blingbling-99/D2Map-Loc",
@@ -14,7 +14,7 @@
   "summary_tables_original_sealed_csv_copies": false,
   "raw_bootstrap_recomputed_here": false,
   "plot_type": "redraw_of_reported_aggregate_point_estimates_and_intervals",
-  "private_review_material_included": false,
+  "private_review_material_included": true,
   "dataset_images_or_models_redistributed": false,
   "sources": [
     {
@@ -124,7 +124,9 @@
     "PROTOCOL_AND_PROVENANCE.md",
     "README.md",
     "RESPONSE_DRAFT.md",
+    "RESPONSE_SUBMISSION.txt",
     "RESULTS.md",
+    "REVIEWER_RESPONSES.md",
     "SOURCES.md",
     "evidence_manifest.json",
     "figures/paired_differences.svg",
@@ -147,16 +149,16 @@
     "SHA256SUMS"
   ],
   "package_validation": {
-    "status": "passed_editorial_and_numeric_preservation_checks",
+    "status": "passed_reviewer_mapping_word_count_and_numeric_preservation_checks",
     "primary_paired_comparison_rows": 13,
     "qualified_pool_primary_rows": 8,
     "absolute_metric_rows": 123,
     "historical_indoor_paired_comparison_rows": 10,
     "historical_indoor_absolute_metric_rows": 9,
     "construction_cost_rows": 12,
-    "response_body_whitespace_words": 383,
+    "response_body_whitespace_words": 396,
     "raw_experiment_recomputation": false,
-    "relative_links_checked": 84,
+    "relative_links_checked": 118,
     "uploaded_source_files_byte_identical": 3,
     "uploaded_statistical_rows_checked": 4608,
     "plot_comparisons_matched_to_sources": 12,
@@ -170,10 +172,16 @@
     "private_path_or_secret_pattern_scan": "no_matches",
     "source_summary_and_figure_blobs_unchanged": 17,
     "all_original_numeric_evidence_preserved": true,
-    "body_primary_tradeoff_direction_explicit": true,
-    "body_point_estimate_and_cost_scope_checked": true
+    "body_point_estimate_and_cost_scope_checked": true,
+    "response_includes_reviewer_codes": true,
+    "response_includes_github_url": true,
+    "scientific_source_summary_and_figure_blobs_unchanged": true,
+    "response_plaintext_matches_markdown_body": true,
+    "reviewer_coverage_independently_reviewed": true,
+    "source_scopes_and_public_code_explanation_reviewed": true,
+    "public_files_checked": 32
   },
-  "previous_snapshot_commit": "2e15916df9d0116d4bd94ec75395a24ff6a45a5e",
+  "previous_snapshot_commit": "9bf2b63b2e57b9bfac8364e8495990ac048507db",
   "qualified_pool_run_status": "complete_as_documented_in_uploaded_final_report",
   "qualified_pool_run_id": "rebuttal_d2map_qualified_pool_20261208_084606",
   "qualified_pool_estimates_publication_status": "all_eight_primary_contrasts_and_report_absolute_values_available",
@@ -243,12 +251,39 @@
     "separate_difference_in_differences_csv_deposited": false,
     "intervals_independently_recomputed": false
   },
-  "presentation_revision": "contribution_focused_summary_with_complete_numeric_evidence_preserved",
+  "presentation_revision": "reviewer_addressed_response_and_detailed_question_evidence_map",
   "new_experiments_or_inferential_statistics_in_this_revision": false,
   "derived_descriptive_value_added": {
     "metric": "offline_construction_time_reduction_percent",
     "formula": "(158.53 - 91.49) / 158.53 * 100",
     "rounded_value": 42.3,
     "scope": "historical_retained_pool_single_core_dense_distance_seeding_comparison"
-  }
+  },
+  "private_review_material_scope": "anonymous reviewer labels and author-written concern paraphrases only",
+  "anonymous_reviewer_codes": [
+    "85AD",
+    "284F",
+    "0D18",
+    "661E",
+    "4C1F"
+  ],
+  "verbatim_review_text_included": false,
+  "review_screenshots_included": false,
+  "reviewer_real_identities_included": false,
+  "conference_submission_performed": false,
+  "manuscript_or_figure_edited_in_this_revision": false,
+  "response_plain_text_file": "RESPONSE_SUBMISSION.txt",
+  "response_contains_public_evidence_url": true,
+  "public_code_numerical_safeguards_inspected": {
+    "source_commit": "9bf2b63b2e57b9bfac8364e8495990ac048507db",
+    "source_path": "d2map_loc/selector.py",
+    "descriptor_floor": "numpy.finfo(numpy.float32).tiny",
+    "mean_normalization": "torch.nn.functional.normalize default eps=1e-12",
+    "original_experiment_implementation_revision_certified": false
+  },
+  "external_method_references": [
+    "https://docs.pytorch.org/docs/main/generated/torch.nn.functional.normalize.html",
+    "https://zju3dv.github.io/splatloc/",
+    "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_SceneSqueezer_Learning_To_Compress_Scene_for_Camera_Relocalization_CVPR_2022_paper.pdf"
+  ]
 }

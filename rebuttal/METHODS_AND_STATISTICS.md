@@ -1,6 +1,6 @@
 # Methods and statistical conventions
 
-[Back to evidence index](README.md)
+[Back to evidence index](README.md) · [Notation and numerical safeguards](REVIEWER_RESPONSES.md#1-to-85ad-application-definitions-numerical-safeguards-and-uncertainty)
 
 ## Selector and baseline definitions
 

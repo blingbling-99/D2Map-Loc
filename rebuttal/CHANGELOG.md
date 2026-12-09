@@ -2,6 +2,18 @@
 
 [Back to evidence index](README.md)
 
+## 9 December 2026 — reviewer-addressed author response
+
+- Rewrote the response around explicit anonymous reviewer codes and shared questions, prioritizing clarity/statistical evidence and the three reviewers' contribution, baseline and generalization questions.
+- Added a 396-word plain-text submission copy, including reviewer headings and a GitHub evidence URL.
+- Added a detailed reviewer guide covering the map notation, public-code normalization safeguards, strong baselines, outdoor validation, initialization, correspondence diagnostics, related work, budget tails and resource measurements.
+- Explicitly acknowledged SplatLoc's landmark selection and SceneSqueezer's learned selection/quantization using primary references.
+- Kept planned manuscript/Fig. 3 revisions distinct from changes actually made to the evidence documentation.
+- Preserved all scientific source files, numerical tables and figures; no new experiments, bootstrap intervals, or numerical comparisons were added.
+- Published only anonymous reviewer labels and author-written question paraphrases; no review screenshot or verbatim review text was added.
+
+[Previous fixed evidence version](https://github.com/blingbling-99/D2Map-Loc/tree/9bf2b63b2e57b9bfac8364e8495990ac048507db/rebuttal).
+
 ## 9 December 2026 — contribution-focused evidence presentation
 
 - Added a contribution guide connecting the method's purpose to component evidence, strong same-pool baselines, the landmark-budget tradeoff, outdoor validation, and offline construction measurements.

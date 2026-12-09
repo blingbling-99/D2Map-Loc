@@ -1,6 +1,6 @@
 # Contribution and supporting evidence
 
-[Back to evidence index](README.md)
+[Back to evidence index](README.md) · [Responses by reviewer](REVIEWER_RESPONSES.md)
 
 ## Research contribution
 
