@@ -2,6 +2,16 @@
 
 [Back to evidence index](README.md)
 
+## 10 December 2026 — direct contribution and evidence presentation
+
+- Rephrased the response to state the supported design effects and practical roles directly.
+- Explained mean-opposed initialization through its fixed starting rule and described the correspondence diagnostics through the quantities they measure.
+- Foregrounded current training-observation evaluation, while retaining the original initialization correction and each measurement's scope.
+- Preserved all eight displayed paired intervals, reviewer codes, the acknowledgment and GitHub link within 398 words.
+- Kept all experimental source files, numerical tables, figures and code unchanged. This revision adds no experiments or statistical comparisons.
+
+[Previous fixed version](https://github.com/blingbling-99/D2Map-Loc/tree/2b6c81d14380aa447acdf5cbfab93c03e207c816/rebuttal).
+
 ## 10 December 2026 — question, comparison, result and interpretation
 
 - Reorganized the response around each reviewer question and its supporting controlled comparison, result and interpretation.

@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "d2map-rebuttal-2026-12-10-question-evidence-interpretation-v7",
+  "snapshot_id": "d2map-rebuttal-2026-12-10-affirmative-evidence-presentation-v8",
   "snapshot_date": "2026-12-10",
   "date_timezone": "Asia/Shanghai",
   "repository": "blingbling-99/D2Map-Loc",
@@ -181,7 +181,7 @@
     "source_scopes_and_public_code_explanation_reviewed": true,
     "public_files_checked": 32
   },
-  "previous_snapshot_commit": "d87eb5caed9d6cb25d248f14a6f32790788012d3",
+  "previous_snapshot_commit": "2b6c81d14380aa447acdf5cbfab93c03e207c816",
   "qualified_pool_run_status": "complete_as_documented_in_uploaded_final_report",
   "qualified_pool_run_id": "rebuttal_d2map_qualified_pool_20261208_084606",
   "qualified_pool_estimates_publication_status": "all_eight_primary_contrasts_and_report_absolute_values_available",
@@ -251,7 +251,7 @@
     "separate_difference_in_differences_csv_deposited": false,
     "intervals_independently_recomputed": false
   },
-  "presentation_revision": "reviewer_question_controlled_comparison_result_and_interpretation",
+  "presentation_revision": "direct_contribution_design_evidence_and_practical_value",
   "new_experiments_or_inferential_statistics_in_this_revision": false,
   "derived_descriptive_value_added": {
     "metric": "offline_construction_time_reduction_percent",
@@ -287,7 +287,7 @@
     "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_SceneSqueezer_Learning_To_Compress_Scene_for_Camera_Relocalization_CVPR_2022_paper.pdf"
   ],
   "current_revision_validation": {
-    "scope": "editorial reorganization and clearer mechanism explanation",
+    "scope": "affirmative wording with complete paired comparisons and measurement scopes",
     "scientific_source_files_and_tables_changed": false,
     "reported_paired_estimates_or_intervals_changed": false,
     "new_experiments_or_inferential_statistics": false,
@@ -296,9 +296,8 @@
     "plaintext_markdown_consistency": "passed",
     "word_count_includes_opening_labels_and_url": true,
     "response_body_whitespace_words": 398,
-    "numerical_tokens_not_new": true,
-    "parent_commit": "d87eb5caed9d6cb25d248f14a6f32790788012d3",
-    "independent_editorial_audit": "passed",
-    "all_eight_displayed_intervals_identical_to_parent": true
+    "parent_commit": "2b6c81d14380aa447acdf5cbfab93c03e207c816",
+    "all_eight_displayed_intervals_identical_to_parent": true,
+    "independent_editorial_review": "passed"
   }
 }

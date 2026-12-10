@@ -8,7 +8,7 @@ D²Map-Loc selects existing descriptor/XYZ pairs offline to meet a searchable-la
 
 ## Responses by reviewer
 
-The [398-word author response](RESPONSE_DRAFT.md) begins by thanking reviewers for the strengths they recognized, then connects controlled comparisons to the concerns it addresses for 85AD, 284F, 0D18, 661E and 4C1F. The [detailed reviewer guide](REVIEWER_RESPONSES.md) connects each question to the corresponding answer and evidence. A [plain-text submission copy](RESPONSE_SUBMISSION.txt) includes the GitHub evidence URL.
+The [398-word author response](RESPONSE_DRAFT.md) opens with specific thanks and presents the design evidence, strong baselines, outdoor validation and practical costs in response to 85AD, 284F, 0D18, 661E and 4C1F. The [detailed reviewer guide](REVIEWER_RESPONSES.md) connects each question to its supporting evidence. A [plain-text submission copy](RESPONSE_SUBMISSION.txt) includes the GitHub URL.
 
 ## Evidence at a glance
 
