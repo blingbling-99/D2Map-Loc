@@ -2,6 +2,15 @@
 
 [Back to evidence index](README.md)
 
+## 10 December 2026 — specific acknowledgment before reviewer replies
+
+- Added an opening thanking all reviewers for their feedback and acknowledging their recognition of the practical motivation, offline design, and controlled budget comparisons.
+- Shortened repeated wording to retain the 397-word limit, including all reviewer-group labels and the GitHub URL.
+- Preserved every numerical value, interval, reviewer group, and scientific comparison in the response.
+- Kept all experimental tables, original source files, figures, and code unchanged from the parent revision.
+
+[Previous fixed version](https://github.com/blingbling-99/D2Map-Loc/tree/dde5bc50e0c6419ded2be14bf40f27ca8cf401d1/rebuttal).
+
 ## 9 December 2026 — reviewer-addressed author response
 
 - Rewrote the response around explicit anonymous reviewer codes and shared questions, prioritizing clarity/statistical evidence and the three reviewers' contribution, baseline and generalization questions.

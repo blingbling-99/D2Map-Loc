@@ -1,6 +1,6 @@
 # D²Map-Loc: evidence for budgeted Gaussian-map localization
 
-**Updated 9 December 2026 · Repaired-pool results and source statistics**
+**Updated 10 December 2026 · Repaired-pool results and source statistics**
 
 D²Map-Loc selects existing descriptor/XYZ pairs offline to meet a searchable-landmark budget while preserving the Gaussian representation and localization backend. The additional evidence supports its normalization and iterative coverage design, measures its accuracy against descriptor-space clustering, and documents a separate implementation benefit in offline construction.
 
@@ -8,7 +8,7 @@ D²Map-Loc selects existing descriptor/XYZ pairs offline to meet a searchable-la
 
 ## Responses by reviewer
 
-The [396-word author response](RESPONSE_DRAFT.md) labels which concerns it addresses for 85AD, 284F, 0D18, 661E and 4C1F. The [detailed reviewer guide](REVIEWER_RESPONSES.md) connects each question to the corresponding answer and evidence. A [plain-text submission copy](RESPONSE_SUBMISSION.txt) includes the GitHub evidence URL.
+The [397-word author response](RESPONSE_DRAFT.md) begins by thanking reviewers for the strengths they recognized, then labels which concerns it addresses for 85AD, 284F, 0D18, 661E and 4C1F. The [detailed reviewer guide](REVIEWER_RESPONSES.md) connects each question to the corresponding answer and evidence. A [plain-text submission copy](RESPONSE_SUBMISSION.txt) includes the GitHub evidence URL.
 
 ## Evidence at a glance
 
@@ -84,7 +84,7 @@ The final report, English facts, and full paired-statistics CSV are preserved un
 | File | Contents |
 |---|---|
 | [Contribution and evidence](CONTRIBUTION_AND_EVIDENCE.md) | Research value and supporting comparisons |
-| [English response](RESPONSE_DRAFT.md) | 396-word response with reviewer-group labels and GitHub URL |
+| [English response](RESPONSE_DRAFT.md) | 397-word response with reviewer-group labels and GitHub URL |
 | [Plain-text response](RESPONSE_SUBMISSION.txt) | Submission body only |
 | [Reviewer-specific answers](REVIEWER_RESPONSES.md) | Question-to-evidence map, definitions, initialization, related work and measurement scopes |
 | [Results](RESULTS.md) | Eight indoor primary contrasts, absolute values, sensitivity, and Cambridge |

@@ -1,6 +1,6 @@
 {
-  "snapshot_id": "d2map-rebuttal-2026-12-09-reviewer-addressed-v5",
-  "snapshot_date": "2026-12-09",
+  "snapshot_id": "d2map-rebuttal-2026-12-10-reviewer-acknowledgment-v6",
+  "snapshot_date": "2026-12-10",
   "date_timezone": "Asia/Shanghai",
   "repository": "blingbling-99/D2Map-Loc",
   "documentation_branch": "rebuttal-evidence-20261208",
@@ -156,7 +156,7 @@
     "historical_indoor_paired_comparison_rows": 10,
     "historical_indoor_absolute_metric_rows": 9,
     "construction_cost_rows": 12,
-    "response_body_whitespace_words": 396,
+    "response_body_whitespace_words": 397,
     "raw_experiment_recomputation": false,
     "relative_links_checked": 118,
     "uploaded_source_files_byte_identical": 3,
@@ -181,7 +181,7 @@
     "source_scopes_and_public_code_explanation_reviewed": true,
     "public_files_checked": 32
   },
-  "previous_snapshot_commit": "9bf2b63b2e57b9bfac8364e8495990ac048507db",
+  "previous_snapshot_commit": "dde5bc50e0c6419ded2be14bf40f27ca8cf401d1",
   "qualified_pool_run_status": "complete_as_documented_in_uploaded_final_report",
   "qualified_pool_run_id": "rebuttal_d2map_qualified_pool_20261208_084606",
   "qualified_pool_estimates_publication_status": "all_eight_primary_contrasts_and_report_absolute_values_available",
@@ -251,7 +251,7 @@
     "separate_difference_in_differences_csv_deposited": false,
     "intervals_independently_recomputed": false
   },
-  "presentation_revision": "reviewer_addressed_response_and_detailed_question_evidence_map",
+  "presentation_revision": "specific_reviewer_acknowledgment_before_point_by_point_response",
   "new_experiments_or_inferential_statistics_in_this_revision": false,
   "derived_descriptive_value_added": {
     "metric": "offline_construction_time_reduction_percent",
@@ -285,5 +285,18 @@
     "https://docs.pytorch.org/docs/main/generated/torch.nn.functional.normalize.html",
     "https://zju3dv.github.io/splatloc/",
     "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_SceneSqueezer_Learning_To_Compress_Scene_for_Camera_Relocalization_CVPR_2022_paper.pdf"
-  ]
+  ],
+  "current_revision_validation": {
+    "scope": "editorial opening and word-count revision",
+    "scientific_source_files_and_tables_changed": false,
+    "numeric_values_and_intervals_in_response_changed": false,
+    "reviewer_codes_preserved": true,
+    "github_link_preserved": true,
+    "plaintext_markdown_consistency": "passed",
+    "word_count_includes_opening_labels_and_url": true,
+    "response_body_whitespace_words": 397,
+    "parent_commit": "dde5bc50e0c6419ded2be14bf40f27ca8cf401d1",
+    "numeric_values_and_intervals_identical_to_parent": true,
+    "reviewer_labels_identical_to_parent": true
+  }
 }
