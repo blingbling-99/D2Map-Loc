@@ -2,6 +2,17 @@
 
 [Back to evidence index](README.md)
 
+## 10 December 2026 — question, comparison, result and interpretation
+
+- Reorganized the response around each reviewer question and its supporting controlled comparison, result and interpretation.
+- Connected the NoNorm and OneShot effects to descriptor direction and coverage updates under fixed pool, budget and backend conditions.
+- Combined the strong descriptor-space baselines and outdoor follow-up into one response to the shared questions from 284F, 0D18 and 661E.
+- Moved the common statistical explanation after the substantive evidence while keeping the evaluation correction visible before the results.
+- Retained the acknowledgment, all reviewer codes, current paired intervals, historical measurement scopes and GitHub link within 398 words.
+- Preserved all experimental source files, tables, figures and code; this is an editorial revision only.
+
+[Previous fixed version](https://github.com/blingbling-99/D2Map-Loc/tree/d87eb5caed9d6cb25d248f14a6f32790788012d3/rebuttal).
+
 ## 10 December 2026 — specific acknowledgment before reviewer replies
 
 - Added an opening thanking all reviewers for their feedback and acknowledging their recognition of the practical motivation, offline design, and controlled budget comparisons.
