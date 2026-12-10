@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "d2map-rebuttal-2026-12-10-acknowledgment-validation-summary-v10",
+  "snapshot_id": "d2map-rebuttal-2026-12-10-consolidated-response-v11",
   "snapshot_date": "2026-12-10",
   "date_timezone": "Asia/Shanghai",
   "repository": "blingbling-99/D2Map-Loc",
@@ -156,7 +156,7 @@
     "historical_indoor_paired_comparison_rows": 10,
     "historical_indoor_absolute_metric_rows": 9,
     "construction_cost_rows": 12,
-    "response_body_whitespace_words": 394,
+    "response_body_whitespace_words": 396,
     "raw_experiment_recomputation": false,
     "relative_links_checked": 118,
     "uploaded_source_files_byte_identical": 3,
@@ -181,7 +181,7 @@
     "source_scopes_and_public_code_explanation_reviewed": true,
     "public_files_checked": 32
   },
-  "previous_snapshot_commit": "0e83bf67b04b1eee62c346aa35c68d6bdd434734",
+  "previous_snapshot_commit": "5cb693f1c33fe1555ed8a88d960b33b7a08e3b81",
   "qualified_pool_run_status": "complete_as_documented_in_uploaded_final_report",
   "qualified_pool_run_id": "rebuttal_d2map_qualified_pool_20261208_084606",
   "qualified_pool_estimates_publication_status": "all_eight_primary_contrasts_and_report_absolute_values_available",
@@ -251,7 +251,7 @@
     "separate_difference_in_differences_csv_deposited": false,
     "intervals_independently_recomputed": false
   },
-  "presentation_revision": "expanded_acknowledgment_and_concise_validation_summary",
+  "presentation_revision": "consolidated_acknowledgment_and_capability_first_method_summary",
   "new_experiments_or_inferential_statistics_in_this_revision": false,
   "derived_descriptive_value_added": {
     "metric": "offline_construction_time_reduction_percent",
@@ -287,31 +287,22 @@
     "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_SceneSqueezer_Learning_To_Compress_Scene_for_Camera_Relocalization_CVPR_2022_paper.pdf"
   ],
   "current_revision_validation": {
-    "scope": "supported component and outdoor gains, historical resource measurements, and completed validation",
+    "scope": "opening and method wording consolidated; all reported scientific numbers unchanged",
     "reviewer_recognition_grounded_in_supplied_reviews": true,
-    "acknowledgment_words": 42,
-    "source_values_verified_against_parent_results_and_costs": true,
-    "scientific_source_files_and_tables_changed": false,
-    "existing_reported_source_estimates_or_intervals_modified": false,
-    "new_experiments_or_inferential_statistics": false,
-    "full_indoor_and_outdoor_seeding_and_lloyd_tables_preserved": true,
-    "five_k_and_correspondence_numbers_preserved_in_detailed_evidence": true,
+    "original_controlled_evaluation_distinguished_from_added_clustering_and_outdoor_comparisons": true,
+    "acknowledgment_words": 39,
+    "response_body_whitespace_words": 396,
+    "scientific_numeric_tokens_match_parent_response": true,
     "original_initialization_correction_disclosed": true,
-    "historical_input_pool_and_dense_distance_implementation_scope_explicit": true,
-    "no_claim_of_indoor_superiority_equivalence_or_noninferiority": true,
-    "seed_metric_order_preserved": true,
-    "source_pages": [
-      "RESULTS.md",
-      "COSTS.md",
-      "REVIEWER_RESPONSES.md"
-    ],
+    "historical_correspondence_and_construction_scope_explicit": true,
+    "initialization_described_as_deterministic_without_accuracy_claim": true,
+    "full_indoor_and_outdoor_baseline_tables_preserved": true,
+    "scientific_source_files_and_tables_changed": false,
+    "new_experiments_or_inferential_statistics": false,
     "reviewer_codes_preserved": true,
     "github_link_preserved": true,
     "plaintext_markdown_consistency": "passed",
     "word_count_includes_opening_labels_and_url": true,
-    "response_body_whitespace_words": 394,
-    "parent_commit": "0e83bf67b04b1eee62c346aa35c68d6bdd434734",
-    "historical_correspondence_scope_explicit": true,
-    "independent_editorial_scope_review": "passed"
+    "parent_commit": "5cb693f1c33fe1555ed8a88d960b33b7a08e3b81"
   }
 }

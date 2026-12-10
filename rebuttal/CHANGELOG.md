@@ -2,6 +2,15 @@
 
 [Back to evidence index](README.md)
 
+## 10 December 2026 — consolidated submission copy
+
+- Consolidated the opening into a nonrepetitive acknowledgment and a separate account of the additional clustering, outdoor, uncertainty and resource analyses.
+- Presented the landmark-selection capability before its farthest-first basis and described the deterministic starting rule without attributing an accuracy gain to initialization.
+- Kept the explicit original-initialization correction, historical correspondence diagnostics and construction-benchmark scope. All scientific numbers match the previous response; complete comparison tables and source artifacts are unchanged.
+- The response contains 396 whitespace-delimited words, including the reviewer labels and evidence URL. No experiment or statistical recomputation was performed.
+
+[Previous fixed version](https://github.com/blingbling-99/D2Map-Loc/tree/5cb693f1c33fe1555ed8a88d960b33b7a08e3b81/rebuttal).
+
 ## 10 December 2026 — expanded acknowledgment and concise validation summary
 
 - Expanded the acknowledgment to identify positive reviewer assessments of conference relevance, practical motivation, offline operation, controlled evaluation and the public implementation.

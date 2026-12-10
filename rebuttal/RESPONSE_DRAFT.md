@@ -4,21 +4,21 @@
 
 **Working author response, updated 10 December 2026.**
 
-**Body length: 394 whitespace-delimited words**, including the acknowledgment, reviewer labels and GitHub URL. The plain-text file contains only the submission body. Check the private form's counter when pasting.
+**Body length: 396 whitespace-delimited words**, including the acknowledgment, reviewer labels and GitHub URL. The plain-text file contains only the submission body. Check the private form's counter when pasting.
 
-The opening acknowledges the paper's conference relevance, practical motivation, offline design, controlled evaluation and public implementation. The response summarizes the supported component effects, the repaired Cambridge follow-up and historical resource measurements. The 5k and historical correspondence paragraphs describe the completed analyses; the full indoor/outdoor seeding and Lloyd comparisons remain in [Results](RESULTS.md). The [reviewer guide](REVIEWER_RESPONSES.md) provides detailed answers and source scopes.
+The acknowledgment identifies the practical motivation, offline design, controlled evaluation and public implementation. The following sentence distinguishes the additional clustering comparisons and outdoor validation. The response summarizes supported component effects, the repaired Cambridge follow-up and historical resource measurements. The full indoor/outdoor seeding and Lloyd comparisons remain in [Results](RESULTS.md); the [reviewer guide](REVIEWER_RESPONSES.md) provides detailed answers and source scopes.
 
-The protocol correction, historical benchmark scope and distinction between searchable-index and total-asset storage remain explicit. The source tables, intervals, figures and original deposited files are unchanged.
+The protocol correction, historical measurement scope and distinction between searchable-index and total-asset storage remain explicit. All scientific numbers, source tables, intervals, figures and original deposited files are unchanged from the previous version.
 
 ---
 
-We thank all reviewers for their constructive feedback and recognition of the work’s relevance to ICASSP. We particularly appreciate the positive assessments of its practical motivation, fully offline design, controlled same-pool and multi-budget evaluation on all official queries, and publicly available implementation.
+We thank the reviewers for their constructive comments and positive assessments of the practical motivation, fully offline design, controlled evaluation, and public implementation. Their feedback guided the additional same-pool clustering comparisons, outdoor validation, and detailed uncertainty and resource analyses.
 
 **85AD, 284F — Clarity.** D² selects K original descriptor/XYZ pairs offline for camera localization, preserving the Gaussian scene and backend. M denotes the searchable map; M_{S_K} is its selected subset. In the public implementation, ε_d=float32-tiny and ε_μ=10^-12 are normalization safeguards. We will expand the introduction and Fig.3 caption with definitions, axes, units and thresholds.
 
 **Shared protocol.** We rebuilt all seven indoor maps from training-image observations at fixed public training-camera poses, replacing joint-SfM initialization containing test-image geometry. Selectors share qualified pools.
 
-**284F, 0D18, 661E — Design evidence.** D² adapts farthest-first coverage to deterministic landmark selection in normalized descriptor space. At fixed pool, budget and backend, normalization and iterative updates improve R@1cm/1° over NoNorm and OneShot by +8.694 [6.988, 10.459] and +1.471 [0.482, 2.482] percentage points. Normalization emphasizes descriptor direction; iterative updates reassess coverage after each selection. Both intervals remain positive at 25/50/100-frame blocks. Mean-opposed initialization fixes the starting rule.
+**284F, 0D18, 661E — Design evidence.** D² provides deterministic, training-free landmark selection for Gaussian-map localization using farthest-first coverage in normalized descriptor space. At fixed pool, budget and backend, normalization and iterative updates improve R@1cm/1° over NoNorm and OneShot by +8.694 [6.988, 10.459] and +1.471 [0.482, 2.482] percentage points. Normalization emphasizes descriptor direction; iterative updates reassess coverage after each selection. Both intervals remain positive at 25/50/100-frame blocks. Mean-opposed initialization gives a deterministic starting point.
 
 **284F, 0D18, 661E — Outdoor evidence and strong baselines.** On the repaired four-scene Cambridge follow-up with the same backend, D² reduces scene-averaged median translation error against same-pool k-means++ seeding by 0.178 cm (paired 95% CI [0.065, 0.324]); the reduction remains 0.165 cm [0.045, 0.327] on 1,128 jointly valid queries. Same-pool seeding and full Lloyd results for both datasets are linked.
 
