@@ -2,6 +2,15 @@
 
 [Back to evidence index](README.md)
 
+## 10 December 2026 — expanded acknowledgment and concise validation summary
+
+- Expanded the acknowledgment to identify positive reviewer assessments of conference relevance, practical motivation, offline operation, controlled evaluation and the public implementation.
+- Kept the supported normalization/update effects and Cambridge error reductions in the response. Condensed the 5k and historical correspondence passages into descriptions of the completed analyses; all numerical comparisons remain in the evidence tables.
+- Preserved the training-observation reconstruction disclosure, the complete seeding/Lloyd result links, and the historical-pool and implementation scope of the construction benchmark.
+- The response body contains 394 whitespace-delimited words, including reviewer labels and its evidence URL. Scientific source files, tables, intervals and figures are unchanged; no experiments or statistical recomputation were performed.
+
+[Previous fixed version](https://github.com/blingbling-99/D2Map-Loc/tree/0e83bf67b04b1eee62c346aa35c68d6bdd434734/rebuttal).
+
 ## 10 December 2026 — focused outdoor error-reduction response
 
 - Focused the strong-baseline paragraph on the repaired Cambridge comparison against descriptor-space k-means++ seeding and its common-valid query sensitivity.

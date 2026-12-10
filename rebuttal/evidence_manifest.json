@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "d2map-rebuttal-2026-12-10-outdoor-reduction-focus-v9",
+  "snapshot_id": "d2map-rebuttal-2026-12-10-acknowledgment-validation-summary-v10",
   "snapshot_date": "2026-12-10",
   "date_timezone": "Asia/Shanghai",
   "repository": "blingbling-99/D2Map-Loc",
@@ -156,7 +156,7 @@
     "historical_indoor_paired_comparison_rows": 10,
     "historical_indoor_absolute_metric_rows": 9,
     "construction_cost_rows": 12,
-    "response_body_whitespace_words": 386,
+    "response_body_whitespace_words": 394,
     "raw_experiment_recomputation": false,
     "relative_links_checked": 118,
     "uploaded_source_files_byte_identical": 3,
@@ -181,7 +181,7 @@
     "source_scopes_and_public_code_explanation_reviewed": true,
     "public_files_checked": 32
   },
-  "previous_snapshot_commit": "61daf53dfc0854aa336d209ece06ed14a4924b0d",
+  "previous_snapshot_commit": "0e83bf67b04b1eee62c346aa35c68d6bdd434734",
   "qualified_pool_run_status": "complete_as_documented_in_uploaded_final_report",
   "qualified_pool_run_id": "rebuttal_d2map_qualified_pool_20261208_084606",
   "qualified_pool_estimates_publication_status": "all_eight_primary_contrasts_and_report_absolute_values_available",
@@ -251,7 +251,7 @@
     "separate_difference_in_differences_csv_deposited": false,
     "intervals_independently_recomputed": false
   },
-  "presentation_revision": "focused_outdoor_seeding_reduction_with_full_comparisons_linked",
+  "presentation_revision": "expanded_acknowledgment_and_concise_validation_summary",
   "new_experiments_or_inferential_statistics_in_this_revision": false,
   "derived_descriptive_value_added": {
     "metric": "offline_construction_time_reduction_percent",
@@ -287,46 +287,31 @@
     "https://openaccess.thecvf.com/content/CVPR2022/papers/Yang_SceneSqueezer_Learning_To_Compress_Scene_for_Camera_Relocalization_CVPR_2022_paper.pdf"
   ],
   "current_revision_validation": {
-    "scope": "focused outdoor paragraph with complete comparator tables preserved",
+    "scope": "supported component and outdoor gains, historical resource measurements, and completed validation",
+    "reviewer_recognition_grounded_in_supplied_reviews": true,
+    "acknowledgment_words": 42,
+    "source_values_verified_against_parent_results_and_costs": true,
     "scientific_source_files_and_tables_changed": false,
-    "existing_reported_estimates_or_intervals_modified": false,
+    "existing_reported_source_estimates_or_intervals_modified": false,
     "new_experiments_or_inferential_statistics": false,
-    "error_reduction_representation": "baseline minus D2; negate estimate and reverse-negate interval endpoints",
-    "source_prior_differences": [
-      {
-        "scope": "Cambridge four scenes method-specific valid queries",
-        "estimate": -0.178,
-        "ci_low": -0.324,
-        "ci_high": -0.065
-      },
-      {
-        "scope": "Cambridge four scenes 1128 common-valid queries",
-        "estimate": -0.165,
-        "ci_low": -0.327,
-        "ci_high": -0.045
-      }
+    "full_indoor_and_outdoor_seeding_and_lloyd_tables_preserved": true,
+    "five_k_and_correspondence_numbers_preserved_in_detailed_evidence": true,
+    "original_initialization_correction_disclosed": true,
+    "historical_input_pool_and_dense_distance_implementation_scope_explicit": true,
+    "no_claim_of_indoor_superiority_equivalence_or_noninferiority": true,
+    "seed_metric_order_preserved": true,
+    "source_pages": [
+      "RESULTS.md",
+      "COSTS.md",
+      "REVIEWER_RESPONSES.md"
     ],
-    "displayed_reductions": [
-      {
-        "estimate": 0.178,
-        "ci_low": 0.065,
-        "ci_high": 0.324
-      },
-      {
-        "estimate": 0.165,
-        "ci_low": 0.045,
-        "ci_high": 0.327
-      }
-    ],
-    "source_page": "RESULTS.md",
-    "full_same_pool_seeding_and_lloyd_results_preserved": true,
-    "explicit_full_comparison_link_pointer_in_response": true,
     "reviewer_codes_preserved": true,
     "github_link_preserved": true,
     "plaintext_markdown_consistency": "passed",
     "word_count_includes_opening_labels_and_url": true,
-    "response_body_whitespace_words": 386,
-    "parent_commit": "61daf53dfc0854aa336d209ece06ed14a4924b0d",
-    "comparison_pointer_covers_both_datasets": true
+    "response_body_whitespace_words": 394,
+    "parent_commit": "0e83bf67b04b1eee62c346aa35c68d6bdd434734",
+    "historical_correspondence_scope_explicit": true,
+    "independent_editorial_scope_review": "passed"
   }
 }
