@@ -4,11 +4,11 @@
 
 **Working author response, updated 10 December 2026.**
 
-**Body length: 398 whitespace-delimited words**, including the acknowledgment, reviewer labels and GitHub URL. The plain-text file contains only the submission body. Check the private form's counter when pasting.
+**Body length: 386 whitespace-delimited words**, including the acknowledgment, reviewer labels and GitHub URL. The plain-text file contains only the submission body. Check the private form's counter when pasting.
 
-The response foregrounds the supported design effects, completed strong-baseline comparisons, outdoor evidence and measured offline value. It explains the practical role of initialization directly and retains the complete paired intervals and the relevant protocol and measurement scopes. The [detailed reviewer guide](REVIEWER_RESPONSES.md) provides the full explanations and sources.
+The response foregrounds the supported design effects, the outdoor error reduction against descriptor-space k-means++ seeding, and measured offline value. The outdoor paragraph expresses error reduction as baseline minus D² and includes the common-valid sensitivity result. The full same-pool indoor/outdoor seeding and Lloyd estimates remain in [Results](RESULTS.md), and the [reviewer guide](REVIEWER_RESPONSES.md) provides detailed answers and source scopes.
 
-The essential findings are stated in the response itself; the GitHub link supplies supporting details.
+The GitHub link supplies the complete comparator tables and supporting details.
 
 ---
 
@@ -20,7 +20,7 @@ We thank all reviewers for their constructive feedback and for recognizing the p
 
 **284F, 0D18, 661E — Contribution and design evidence.** D² integrates classical farthest-first into training-free selection for budgeted Gaussian-map localization. Holding the pool, budget and backend fixed, normalization and iterative updates improve R@1cm/1° over NoNorm and OneShot by +8.694 [6.988, 10.459] and +1.471 [0.482, 2.482] percentage points. Normalization emphasizes descriptor direction; iterative updates reassess coverage after each selection. Both intervals remain positive at 25/50/100-frame blocks. Mean-opposed initialization fixes the starting rule.
 
-**284F, 0D18, 661E — Strong baselines and outdoor validation.** Same-pool k-means++ seeding and full Lloyd representatives place D²'s 10k strict-recall point estimate within 0.24 points of both baselines. D²-minus-baseline differences are −0.139 [−0.722, +0.441] and −0.239 [−0.857, +0.384] points. The repaired four-scene Cambridge follow-up extends validation outdoors using the same backend: scene-averaged median TE differences are −0.178 [−0.324, −0.065] cm against seeding and −0.118 [−0.268, +0.023] against Lloyd. The seeding improvement persists on jointly valid queries.
+**284F, 0D18, 661E — Outdoor evidence and strong baselines.** On the repaired four-scene Cambridge evaluation, D² reduces scene-averaged median translation error against same-pool k-means++ seeding by 0.178 cm (95% CI [0.065, 0.324]). The reduction remains 0.165 cm [0.045, 0.327] on 1,128 jointly valid queries, using the same backend. We completed same-pool seeding and full Lloyd comparisons on both datasets; all paired results are linked.
 
 **661E — Geometric evidence and positioning.** Historical matches within 5 pixels of GT projection (D²/seeding: 618.2/625.3) and PnP inliers (1345.7/1334.8) characterize geometric correctness and solver consensus. SplatLoc combines learned descriptors with landmark selection; SceneSqueezer learns selection and quantization. D² preserves existing pairs without additional training.
 

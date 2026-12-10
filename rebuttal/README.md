@@ -8,7 +8,7 @@ D²Map-Loc selects existing descriptor/XYZ pairs offline to meet a searchable-la
 
 ## Responses by reviewer
 
-The [398-word author response](RESPONSE_DRAFT.md) opens with specific thanks and presents the design evidence, strong baselines, outdoor validation and practical costs in response to 85AD, 284F, 0D18, 661E and 4C1F. The [detailed reviewer guide](REVIEWER_RESPONSES.md) connects each question to its supporting evidence. A [plain-text submission copy](RESPONSE_SUBMISSION.txt) includes the GitHub URL.
+The [386-word author response](RESPONSE_DRAFT.md) opens with specific thanks and presents the design evidence, strong baselines, outdoor validation and practical costs in response to 85AD, 284F, 0D18, 661E and 4C1F. The [detailed reviewer guide](REVIEWER_RESPONSES.md) connects each question to its supporting evidence. A [plain-text submission copy](RESPONSE_SUBMISSION.txt) includes the GitHub URL.
 
 ## Evidence at a glance
 
@@ -84,7 +84,7 @@ The final report, English facts, and full paired-statistics CSV are preserved un
 | File | Contents |
 |---|---|
 | [Contribution and evidence](CONTRIBUTION_AND_EVIDENCE.md) | Research value and supporting comparisons |
-| [English response](RESPONSE_DRAFT.md) | 398-word response with reviewer-group labels and GitHub URL |
+| [English response](RESPONSE_DRAFT.md) | 386-word response with reviewer-group labels and GitHub URL |
 | [Plain-text response](RESPONSE_SUBMISSION.txt) | Submission body only |
 | [Reviewer-specific answers](REVIEWER_RESPONSES.md) | Question-to-evidence map, definitions, initialization, related work and measurement scopes |
 | [Results](RESULTS.md) | Eight indoor primary contrasts, absolute values, sensitivity, and Cambridge |

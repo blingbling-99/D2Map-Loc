@@ -2,6 +2,16 @@
 
 [Back to evidence index](README.md)
 
+## 10 December 2026 — focused outdoor error-reduction response
+
+- Focused the strong-baseline paragraph on the repaired Cambridge comparison against descriptor-space k-means++ seeding and its common-valid query sensitivity.
+- Expressed the existing translation-error differences as reductions: 0.178 cm [0.065, 0.324], and 0.165 cm [0.045, 0.327] on 1,128 jointly valid queries. This reverses the sign and interval endpoints of the published D²-minus-seeding contrasts without introducing a new estimate.
+- Retained an explicit pointer to all paired results for the completed same-pool seeding and full Lloyd comparisons on both datasets.
+- Kept the full seeding/Lloyd indoor and outdoor tables, uncertainty intervals, figures, source files and reviewer guide unchanged.
+- The response body now contains 386 words, including the acknowledgment, labels and GitHub URL. No experiment or statistical recomputation was performed.
+
+[Previous fixed version](https://github.com/blingbling-99/D2Map-Loc/tree/61daf53dfc0854aa336d209ece06ed14a4924b0d/rebuttal).
+
 ## 10 December 2026 — direct contribution and evidence presentation
 
 - Rephrased the response to state the supported design effects and practical roles directly.
