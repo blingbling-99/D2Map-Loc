@@ -2,6 +2,13 @@
 
 [Back to evidence index](README.md)
 
+## 10 December 2026 — five-word trim
+
+- Removed exactly five words after the acknowledgment, reducing the submission body from 396 to 391 whitespace-delimited words. The opening is unchanged.
+- All scientific numbers, reviewer labels, protocol-correction wording, historical source scopes and baseline implementation restrictions are preserved. No experiments or statistical recomputation were performed.
+
+[Previous fixed version](https://github.com/blingbling-99/D2Map-Loc/tree/8c27533054785d58b522f676d92270da08712d38/rebuttal).
+
 ## 10 December 2026 — consolidated submission copy
 
 - Consolidated the opening into a nonrepetitive acknowledgment and a separate account of the additional clustering, outdoor, uncertainty and resource analyses.
